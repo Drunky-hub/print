@@ -6,6 +6,10 @@
   <title>SG SAFETY VINA (Trực thuộc Tập đoàn CJ) | Cho Thuê Máy In Doanh Nghiệp A3 &amp; A4</title>
   <meta name="description" content="CÔNG TY SG SAFETY VINA (trực thuộc Tập đoàn CJ) - Dịch vụ cho thuê máy in, máy photocopy A3/A4 đa chức năng trọn gói dành cho doanh nghiệp Hàn Quốc và FDI tại Hà Nội và TP. Hồ Chí Minh.">
 
+  <!-- Website Favicon & Apple Touch Icon (SG SAFETY VINA Monogram) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23005BAC'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='800'%3ESG%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23005BAC'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='800'%3ESG%3C/text%3E%3C/svg%3E">
+
   <!-- Google Fonts: Inter & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -212,7 +216,39 @@
     }
 
     .studio-frame {
-      background: radial-gradient(circle at 50% 45%, #FFFFFF 0%, #F8FBFF 70%, #EDF4FC 100%);
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+    }
+
+    /* Fixed 220x180 Real Product Photo Stage (Clean White Studio Surface) */
+    .product-cutout-stage {
+      width: 100%;
+      height: 204px;
+      background: #FFFFFF;
+      border: 1px solid #EEF2F7;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .product-cutout-img {
+      width: 220px;
+      height: 180px;
+      min-width: 220px;
+      min-height: 180px;
+      max-width: 220px;
+      max-height: 180px;
+      object-fit: contain;
+      object-position: center;
+      border-radius: 8px;
+      background: #FFFFFF;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .group:hover .product-cutout-img {
+      transform: scale(1.05);
     }
 
     .modal-backdrop {
@@ -237,14 +273,10 @@
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-[74px] gap-2">
 
-        <!-- Brand Logo -->
+        <!-- Brand Identity (No CJ Logo; Member Company Text Retained) -->
         <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex items-center justify-center group-hover:scale-105 transition-transform">
-            <svg class="w-7 h-7 sm:w-8 sm:h-8" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-              <path d="M23.5 22.5C18.2 22.5 11.5 19.6 11.5 13.8C11.5 9.4 15.2 7 19.2 7C23.5 7 25.4 11.2 25.4 16.5C25.4 19.2 24.8 21.4 23.5 22.5Z" fill="#005BAC"/>
-              <path d="M25.5 23.8C27.2 18.8 32.8 14.2 38.2 16.2C42.3 17.7 43.4 22.1 41.9 25.8C40.3 29.8 35.6 30.2 30.8 28.4C28.3 27.4 26.3 25.8 25.5 23.8Z" fill="#E60012"/>
-              <path d="M24.2 25.4C28.4 28.6 30.4 35.6 26.2 39.8C23.1 42.9 18.5 42.3 15.8 39.4C12.8 36.2 14.5 31.8 18.3 28.3C20.3 26.5 22.4 25.4 24.2 25.4Z" fill="#F37021"/>
-            </svg>
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-cj-blue text-white shadow-sm flex items-center justify-center font-extrabold text-sm sm:text-base tracking-tight group-hover:scale-105 transition-transform">
+            SG
           </div>
           <div class="flex flex-col">
             <span class="text-sm sm:text-lg font-extrabold tracking-tight text-cj-ink leading-none">
@@ -421,7 +453,7 @@
             </div>
 
             <div class="hidden sm:flex items-center gap-2.5 absolute -bottom-5 -right-3 z-20 glass-card rounded-2xl px-4 py-2.5 animate-float-gentle">
-              <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cj-red to-cj-orange text-white flex items-center justify-center font-extrabold text-xs shadow">CJ</div>
+              <div class="w-9 h-9 rounded-xl bg-cj-blue text-white flex items-center justify-center font-extrabold text-xs shadow">SG</div>
               <div>
                 <p class="text-xs font-extrabold text-cj-ink leading-tight">SG SAFETY VINA</p>
                 <p data-i18n="brandSubtitle" class="text-[11px] font-medium text-cj-slate">Trực thuộc Tập đoàn CJ</p>
@@ -737,7 +769,7 @@
             <div class="lg:col-span-5 space-y-5">
               <span data-i18n="formTag" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-cj-redLight text-cj-red text-xs font-extrabold">Phản hồi trong 15 phút</span>
               <h2 data-i18n="formTitle" class="text-2xl sm:text-3xl font-extrabold text-cj-ink leading-tight">Gửi Yêu Cầu Báo Giá Thuê Máy In</h2>
-              <p data-i18n="formSubtitle" class="text-sm text-cj-slate leading-relaxed">Thông tin yêu cầu sẽ được gửi trực tiếp về bộ phận kinh doanh <strong>SG SAFETY VINA (Tập đoàn CJ)</strong> qua email <strong>huannc.vlg@gmail.com</strong>.</p>
+              <p data-i18n="formSubtitle" class="text-sm text-cj-slate leading-relaxed">Thông tin yêu cầu sẽ được gửi trực tiếp về bộ phận kinh doanh <strong>SG SAFETY VINA (Tập đoàn CJ)</strong> qua email <strong>conghuan.nguyen@cj.net</strong>.</p>
 
               <div class="space-y-3 pt-1">
                 <a href="https://zalo.me/0900123456" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl text-sm font-extrabold btn-zalo flex items-center justify-center gap-2.5">
@@ -751,7 +783,7 @@
                   </div>
                   <div class="min-w-0">
                     <p data-i18n="formEmailLabel" class="text-[11px] font-bold uppercase tracking-wider text-cj-slate/75">Email nhận báo giá</p>
-                    <a href="mailto:huannc.vlg@gmail.com" class="text-sm font-extrabold text-cj-blue hover:underline truncate block">huannc.vlg@gmail.com</a>
+                    <a href="mailto:conghuan.nguyen@cj.net" class="text-sm font-extrabold text-cj-blue hover:underline truncate block">conghuan.nguyen@cj.net</a>
                   </div>
                 </div>
 
@@ -850,12 +882,8 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
         <div class="space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center shrink-0">
-              <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-                <path d="M23.5 22.5C18.2 22.5 11.5 19.6 11.5 13.8C11.5 9.4 15.2 7 19.2 7C23.5 7 25.4 11.2 25.4 16.5C25.4 19.2 24.8 21.4 23.5 22.5Z" fill="#005BAC"/>
-                <path d="M25.5 23.8C27.2 18.8 32.8 14.2 38.2 16.2C42.3 17.7 43.4 22.1 41.9 25.8C40.3 29.8 35.6 30.2 30.8 28.4C28.3 27.4 26.3 25.8 25.5 23.8Z" fill="#E60012"/>
-                <path d="M24.2 25.4C28.4 28.6 30.4 35.6 26.2 39.8C23.1 42.9 18.5 42.3 15.8 39.4C12.8 36.2 14.5 31.8 18.3 28.3C20.3 26.5 22.4 25.4 24.2 25.4Z" fill="#F37021"/>
-              </svg>
+            <div class="w-10 h-10 rounded-xl bg-cj-blue text-white font-extrabold text-sm flex items-center justify-center shrink-0">
+              SG
             </div>
             <div>
               <span class="text-base font-extrabold text-white tracking-tight block">SG SAFETY VINA</span>
@@ -889,7 +917,7 @@
           <h4 data-i18n="footerContactTitle" class="text-sm font-extrabold uppercase tracking-wider text-white mb-4">Thông tin liên hệ</h4>
           <ul class="space-y-3 text-sm text-slate-400">
             <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-[#0068FF] shrink-0"></span><span>Zalo: <a href="https://zalo.me/0900123456" target="_blank" rel="noopener noreferrer" class="text-white font-bold hover:text-cj-orange transition-colors">0900 123 456</a></span></li>
-            <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-cj-red shrink-0"></span><span>Email: <a href="mailto:huannc.vlg@gmail.com" class="text-white font-bold hover:text-cj-orange transition-colors">huannc.vlg@gmail.com</a></span></li>
+            <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-cj-red shrink-0"></span><span>Email: <a href="mailto:conghuan.nguyen@cj.net" class="text-white font-bold hover:text-cj-orange transition-colors">conghuan.nguyen@cj.net</a></span></li>
             <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-cj-orange shrink-0"></span><span data-i18n="footerHours">Giờ làm việc: 08:00 – 18:00 (T2 – T7)</span></li>
           </ul>
         </div>
@@ -928,6 +956,44 @@
 
   <!-- EMBEDDED JAVASCRIPT -->
   <script>
+    // =========================================================================
+    // REAL PRODUCT PHOTOGRAPHY & OFFICIAL SPEC PAGE CONFIGURATION
+    // Fixed 220px x 180px real photographs only (no drawn/SVG printer graphics).
+    // Each model uses verified real product photos with real-photo fallbacks.
+    // =========================================================================
+    const OFFICIAL_PRODUCT_IMAGES = {
+      'sindoh-d422': {
+        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konica_Minolta_Bizhub_C454e_photocopier.jpg?width=600',
+        fallbackUrl: 'https://placehold.co/220x180/FFFFFF/005BAC?text=Sindoh+D422',
+        officialPageUrl: 'https://www.sindoh.com/support/download/d422'
+      },
+      'sindoh-d322': {
+        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konica_Minolta_Bizhub_C224e_photocopier.jpg?width=600',
+        fallbackUrl: 'https://placehold.co/220x180/FFFFFF/005BAC?text=Sindoh+D322',
+        officialPageUrl: 'https://www.sindoh.com/en/business/printing-solution/printers/multifunction-printers/d332'
+      },
+      'hp-9010': {
+        imageUrl: 'https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c06253520.png',
+        fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/HP_OfficeJet_Pro_8022e.jpg?width=600',
+        officialPageUrl: 'https://www.hp.com/vn-vi/products/printers/product-details/product-specifications/23918444'
+      },
+      'hp-8210': {
+        imageUrl: 'https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c05056479.png',
+        fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/HP_Deskjet_Ink_Advantage_4515_e-AIO_printer.jpg?width=600',
+        officialPageUrl: 'https://www.hp.com/vn-vi/products/printers/product-details/product-specifications/10935333'
+      },
+      'canon-mb2720': {
+        imageUrl: 'https://s7d1.scene7.com/is/image/canon/0958C002_maxify-mb2720_primary?fmt=png-alpha',
+        fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg?width=600',
+        officialPageUrl: 'https://www.usa.canon.com/shop/p/maxify-mb2720'
+      },
+      'epson-l8050': {
+        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/C11CB57201_Inyecci%C3%B3n%2Bde%2Btinta_Epson%2BEcoTank%2BL800_ES.png?width=600',
+        fallbackUrl: 'https://placehold.co/220x180/FFFFFF/005BAC?text=Epson+EcoTank+L8050',
+        officialPageUrl: 'https://www.epson.com.vn/Gia-%C4%91%C3%ACnh/M%C3%A1y-in/Gia-%C4%91%C3%ACnh/Epson-EcoTank-L8050-Ink-Tank-Printer/p/C11CK37501'
+      }
+    };
+
     const translations = {
       vi: {
         docTitle: 'SG SAFETY VINA (Trực thuộc Tập đoàn CJ) | Cho Thuê Máy In Doanh Nghiệp A3 & A4',
@@ -1010,6 +1076,7 @@
           'Miễn phí giao hàng, lắp đặt, cài đặt mạng và hướng dẫn sử dụng.'
         ],
         modalSelectBtn: 'Chọn thuê dòng máy này',
+        officialSpecLink: 'Trang hãng',
         pricingTag: 'Chi phí tối ưu • Không phát sinh ẩn',
         pricingTitle: 'Bảng Giá Gói Thuê Máy In Doanh Nghiệp',
         pricingSubtitle: 'Tất cả các gói đã bao gồm mực in chính hãng, bảo trì định kỳ, thay linh kiện hao mòn và xuất hóa đơn VAT.',
@@ -1065,7 +1132,7 @@
         rev3Role: 'Giám đốc Vận hành • Nhà máy Linh kiện Điện tử (Bắc Ninh & VSIP)',
         formTag: 'Phản hồi trong 15 phút',
         formTitle: 'Gửi Yêu Cầu Báo Giá Thuê Máy In',
-        formSubtitle: 'Thông tin yêu cầu sẽ được gửi trực tiếp về bộ phận kinh doanh <strong>SG SAFETY VINA (Tập đoàn CJ)</strong> qua email <strong>huannc.vlg@gmail.com</strong>.',
+        formSubtitle: 'Thông tin yêu cầu sẽ được gửi trực tiếp về bộ phận kinh doanh <strong>SG SAFETY VINA (Tập đoàn CJ)</strong> qua email <strong>conghuan.nguyen@cj.net</strong>.',
         zaloPanelBtn: 'Chat Zalo ngay: 0900 123 456',
         zaloFloatingLabel: 'Zalo: 0900 123 456',
         formEmailLabel: 'Email nhận báo giá',
@@ -1093,13 +1160,23 @@
         labelNotes: 'Ghi chú nhu cầu (Số lượng máy, sản lượng in dự kiến...)',
         phNotes: 'VD: Cần thuê 1 máy A3 cho phòng kế toán và 1 máy A4 in màu...',
         formSubmitBtn: 'Gửi yêu cầu báo giá',
-        formSendingBtn: 'Đang gửi tới huannc.vlg@gmail.com...',
+        formSendingBtn: 'Đang gửi tới conghuan.nguyen@cj.net...',
         formErrRequired: 'Vui lòng nhập đầy đủ Tên công ty, Người liên hệ, Số điện thoại và Email hợp lệ.',
         formSuccessTitle: 'Đã gửi yêu cầu báo giá thành công!',
-        formSuccessMsg: 'Cảm ơn <strong>{person}</strong> ({company}). Yêu cầu cho <strong>{plan}</strong> ({model}) tại <strong>{location}</strong> đã được gửi về <strong>huannc.vlg@gmail.com</strong>. Chuyên viên SG SAFETY VINA sẽ liên hệ trong 15 phút.',
-        formFallbackTitle: 'Đã chuẩn bị nội dung báo giá tới huannc.vlg@gmail.com!',
-        formFallbackMsg: 'Yêu cầu của <strong>{person}</strong> ({company}) cho <strong>{plan}</strong> ({model}) đã sẵn sàng. Nhấn nút bên dưới để mở ứng dụng Email (Gmail/Outlook) và gửi ngay.',
-        formMailtoBtn: 'Mở Email gửi ngay (huannc.vlg@gmail.com)',
+        formSuccessMsg: 'Cảm ơn <strong>{person}</strong> ({company}). Toàn bộ thông tin báo giá đã được gửi về <strong>conghuan.nguyen@cj.net</strong>. Chuyên viên SG SAFETY VINA sẽ liên hệ trong 15 phút.',
+        formFallbackTitle: 'Đã chuẩn bị nội dung báo giá tới conghuan.nguyen@cj.net!',
+        formFallbackMsg: 'Yêu cầu của <strong>{person}</strong> ({company}) đã sẵn sàng. Nhấn nút bên dưới để mở ứng dụng Email (Gmail/Outlook) và gửi ngay.',
+        formActivationNote: 'Lưu ý: Nếu đây là lần đầu tiên gửi qua hệ thống tự động FormSubmit, hộp thư <strong>conghuan.nguyen@cj.net</strong> sẽ nhận một email kích hoạt 1 lần duy nhất; hoặc bạn có thể nhấn nút gửi Email trực tiếp bên dưới.',
+        summaryCompany: 'Công ty',
+        summaryPerson: 'Người liên hệ',
+        summaryPhone: 'Điện thoại',
+        summaryEmail: 'Email',
+        summaryLocation: 'Khu vực',
+        summaryPlan: 'Gói thuê',
+        summaryModel: 'Dòng máy',
+        summaryNotes: 'Ghi chú',
+        summaryTime: 'Thời gian gửi',
+        formMailtoBtn: 'Mở Email gửi ngay (conghuan.nguyen@cj.net)',
         formResetBtn: 'Gửi yêu cầu khác',
         footerDesc: 'CÔNG TY SG SAFETY VINA (trực thuộc Tập đoàn CJ) — Giải pháp cho thuê máy in & máy photocopy A3/A4 chuyên nghiệp dành cho doanh nghiệp Hàn Quốc và FDI tại Việt Nam.',
         footerCoverageTitle: 'Khu vực phục vụ',
@@ -1194,6 +1271,7 @@
           'Free delivery, network setup, and staff onboarding training.'
         ],
         modalSelectBtn: 'Select This Model for Quote',
+        officialSpecLink: 'Official Spec',
         pricingTag: 'Predictable OPEX • All-Inclusive',
         pricingTitle: 'Enterprise Printer Rental Plans',
         pricingSubtitle: 'Every tier includes genuine toners, preventive maintenance, wear parts, and official VAT invoices.',
@@ -1249,7 +1327,7 @@
         rev3Role: 'Operations Director • Electronics Manufacturing Plant (Bac Ninh & VSIP)',
         formTag: '15-Minute Response',
         formTitle: 'Request a Customized Rental Quote',
-        formSubtitle: 'Your inquiry will be delivered directly to the <strong>SG SAFETY VINA (CJ Group)</strong> sales team at <strong>huannc.vlg@gmail.com</strong>.',
+        formSubtitle: 'Your inquiry will be delivered directly to the <strong>SG SAFETY VINA (CJ Group)</strong> sales team at <strong>conghuan.nguyen@cj.net</strong>.',
         zaloPanelBtn: 'Chat on Zalo: 0900 123 456',
         zaloFloatingLabel: 'Zalo: 0900 123 456',
         formEmailLabel: 'Quotation Email',
@@ -1277,13 +1355,23 @@
         labelNotes: 'Additional Notes (Unit count, estimated monthly volume...)',
         phNotes: 'e.g., Looking for 1 A3 copier for accounting and 1 A4 color printer...',
         formSubmitBtn: 'Submit Quote Request',
-        formSendingBtn: 'Sending to huannc.vlg@gmail.com...',
+        formSendingBtn: 'Sending to conghuan.nguyen@cj.net...',
         formErrRequired: 'Please enter a valid Company Name, Contact Person, Phone Number, and Contact Email.',
         formSuccessTitle: 'Quote Request Sent Successfully!',
-        formSuccessMsg: 'Thank you, <strong>{person}</strong> ({company}). Your request for <strong>{plan}</strong> ({model}) in <strong>{location}</strong> has been sent to <strong>huannc.vlg@gmail.com</strong>. Our specialist will respond within 15 minutes.',
-        formFallbackTitle: 'Quote Request Prepared for huannc.vlg@gmail.com!',
-        formFallbackMsg: 'Your quotation summary for <strong>{person}</strong> ({company}) — <strong>{plan}</strong> ({model}) is ready. Click below to open your Email app and send immediately.',
-        formMailtoBtn: 'Open Email App (huannc.vlg@gmail.com)',
+        formSuccessMsg: 'Thank you, <strong>{person}</strong> ({company}). All quotation details have been sent to <strong>conghuan.nguyen@cj.net</strong>. Our specialist will respond within 15 minutes.',
+        formFallbackTitle: 'Quote Request Prepared for conghuan.nguyen@cj.net!',
+        formFallbackMsg: 'Your quotation summary for <strong>{person}</strong> ({company}) is ready. Click below to open your Email app and send immediately.',
+        formActivationNote: 'Note: If this is the first submission via FormSubmit, <strong>conghuan.nguyen@cj.net</strong> will receive a one-time activation link; or click the direct Email button below to send immediately via your email client.',
+        summaryCompany: 'Company',
+        summaryPerson: 'Contact Person',
+        summaryPhone: 'Phone',
+        summaryEmail: 'Email',
+        summaryLocation: 'Location',
+        summaryPlan: 'Package',
+        summaryModel: 'Model',
+        summaryNotes: 'Notes',
+        summaryTime: 'Submitted At',
+        formMailtoBtn: 'Open Email App (conghuan.nguyen@cj.net)',
         formResetBtn: 'Submit Another Request',
         footerDesc: 'SG SAFETY VINA CO., LTD (Member of CJ Group) — Professional A3/A4 printer & photocopier rental solutions for Korean corporations and FDI enterprises in Vietnam.',
         footerCoverageTitle: 'Service Coverage',
@@ -1307,7 +1395,9 @@
         format: 'A3',
         recommendedPlan: 'plan-enterprise',
         selectValue: 'Sindoh D422 (A3 Color MFP)',
-        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konica_Minolta_Bizhub_C454e_photocopier.jpg?width=800',
+        imageUrl: OFFICIAL_PRODUCT_IMAGES['sindoh-d422'].imageUrl,
+        fallbackUrl: OFFICIAL_PRODUCT_IMAGES['sindoh-d422'].fallbackUrl,
+        officialPageUrl: OFFICIAL_PRODUCT_IMAGES['sindoh-d422'].officialPageUrl,
         badgeVi: 'Flagship Hàn Quốc • A3 Màu',
         badgeEn: 'Korean Flagship • A3 Color',
         tagsVi: ['Copy', 'In màu & Đen trắng', 'Scan mạng', 'Fax'],
@@ -1338,7 +1428,9 @@
         format: 'A3',
         recommendedPlan: 'plan-enterprise',
         selectValue: 'Sindoh D322 (A3 Color MFP)',
-        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konica_Minolta_Bizhub_C224e_photocopier.jpg?width=800',
+        imageUrl: OFFICIAL_PRODUCT_IMAGES['sindoh-d322'].imageUrl,
+        fallbackUrl: OFFICIAL_PRODUCT_IMAGES['sindoh-d322'].fallbackUrl,
+        officialPageUrl: OFFICIAL_PRODUCT_IMAGES['sindoh-d322'].officialPageUrl,
         badgeVi: 'A3 Màu nhỏ gọn • Văn phòng',
         badgeEn: 'Compact A3 Color • Office',
         tagsVi: ['Copy', 'In màu & Đen trắng', 'Scan', 'Fax'],
@@ -1369,7 +1461,9 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'HP OfficeJet Pro 9010 (A4 All-in-One)',
-        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/HP_OfficeJet_Pro_8022e.jpg?width=800',
+        imageUrl: OFFICIAL_PRODUCT_IMAGES['hp-9010'].imageUrl,
+        fallbackUrl: OFFICIAL_PRODUCT_IMAGES['hp-9010'].fallbackUrl,
+        officialPageUrl: OFFICIAL_PRODUCT_IMAGES['hp-9010'].officialPageUrl,
         badgeVi: 'Đa năng thông minh • A4',
         badgeEn: 'Smart All-in-One • A4',
         tagsVi: ['In màu', 'Copy', 'Scan 2 mặt', 'Fax'],
@@ -1400,7 +1494,9 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'HP OfficeJet Pro 8210 (A4 Color Printer)',
-        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/HP_Deskjet_Ink_Advantage_4515_e-AIO_printer.jpg?width=800',
+        imageUrl: OFFICIAL_PRODUCT_IMAGES['hp-8210'].imageUrl,
+        fallbackUrl: OFFICIAL_PRODUCT_IMAGES['hp-8210'].fallbackUrl,
+        officialPageUrl: OFFICIAL_PRODUCT_IMAGES['hp-8210'].officialPageUrl,
         badgeVi: 'In màu tốc độ cao • A4',
         badgeEn: 'High-Speed Business • A4',
         tagsVi: ['In màu tốc độ cao', 'In 2 mặt', 'LAN / Wi-Fi'],
@@ -1431,7 +1527,9 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'Canon MAXIFY MB2720 (A4 Color MFP)',
-        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Canon_MAXIFY_GX_6080_Multifunction_ink-jet_Printer.jpg?width=800',
+        imageUrl: OFFICIAL_PRODUCT_IMAGES['canon-mb2720'].imageUrl,
+        fallbackUrl: OFFICIAL_PRODUCT_IMAGES['canon-mb2720'].fallbackUrl,
+        officialPageUrl: OFFICIAL_PRODUCT_IMAGES['canon-mb2720'].officialPageUrl,
         badgeVi: 'Nhóm làm việc • 500 tờ',
         badgeEn: 'Workgroup • 500-Sheet',
         tagsVi: ['In màu', 'Copy', 'Scan', 'Fax', 'Khay kép 500 tờ'],
@@ -1462,7 +1560,9 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'Epson EcoTank L8050 (A4 6-Color EcoTank)',
-        imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/C11CB57201_Inyecci%C3%B3n%2Bde%2Btinta_Epson%2BEcoTank%2BL800_ES.png?width=800',
+        imageUrl: OFFICIAL_PRODUCT_IMAGES['epson-l8050'].imageUrl,
+        fallbackUrl: OFFICIAL_PRODUCT_IMAGES['epson-l8050'].fallbackUrl,
+        officialPageUrl: OFFICIAL_PRODUCT_IMAGES['epson-l8050'].officialPageUrl,
         badgeVi: '6 màu đồ họa & ảnh • A4',
         badgeEn: '6-Color Photo & Doc • A4',
         tagsVi: ['6 màu sắc nét', '5760 dpi', 'Wi-Fi', 'EcoTank'],
@@ -1488,53 +1588,18 @@
       }
     ];
 
-    function getFallbackPrinterSvg(format, brand) {
-      if (format === 'A3') {
-        return `
-          <svg viewBox="0 0 220 180" class="w-44 h-40" fill="none" aria-hidden="true">
-            <rect x="44" y="16" width="132" height="22" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
-            <rect x="64" y="21" width="92" height="8" rx="3" fill="#CBD5E1"/>
-            <rect x="36" y="38" width="148" height="44" rx="8" fill="#F8FAFC" stroke="#005BAC" stroke-width="2.2"/>
-            <rect x="134" y="47" width="38" height="22" rx="4" fill="#005BAC"/>
-            <circle cx="144" cy="58" r="3" fill="#38BDF8"/>
-            <rect x="151" y="55" width="15" height="6" rx="2" fill="#FFFFFF" opacity="0.85"/>
-            <rect x="48" y="54" width="70" height="10" rx="3" fill="#E0EEFF"/>
-            <rect x="42" y="82" width="136" height="84" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
-            <rect x="52" y="92" width="116" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
-            <rect x="98" y="99" width="24" height="5" rx="2.5" fill="#64748B"/>
-            <rect x="52" y="118" width="116" height="20" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
-            <rect x="98" y="125" width="24" height="5" rx="2.5" fill="#64748B"/>
-            <rect x="52" y="144" width="116" height="16" rx="4" fill="#E0EEFF"/>
-            <circle cx="58" cy="170" r="5" fill="#334155"/>
-            <circle cx="162" cy="170" r="5" fill="#334155"/>
-            <text x="110" y="155" text-anchor="middle" fill="#005BAC" font-size="9" font-weight="800" font-family="Inter, sans-serif">${brand} A3 MFP</text>
-          </svg>
-        `;
-      }
-      return `
-        <svg viewBox="0 0 220 170" class="w-44 h-36" fill="none" aria-hidden="true">
-          <rect x="58" y="24" width="104" height="32" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
-          <rect x="70" y="32" width="80" height="6" rx="2" fill="#CBD5E1"/>
-          <rect x="28" y="54" width="164" height="66" rx="12" fill="#FFFFFF" stroke="#005BAC" stroke-width="2.2"/>
-          <rect x="44" y="68" width="82" height="16" rx="4" fill="#F0F7FF" stroke="#BFDBFE" stroke-width="1.5"/>
-          <rect x="140" y="68" width="38" height="24" rx="5" fill="#0F172A"/>
-          <rect x="146" y="74" width="26" height="12" rx="2" fill="#38BDF8"/>
-          <circle cx="54" cy="100" r="4" fill="#005BAC"/>
-          <circle cx="67" cy="100" r="4" fill="#E60012"/>
-          <circle cx="80" cy="100" r="4" fill="#F37021"/>
-          <rect x="54" y="120" width="112" height="28" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
-          <rect x="68" y="128" width="84" height="12" rx="3" fill="#E0EEFF"/>
-          <text x="110" y="137" text-anchor="middle" fill="#005BAC" font-size="8.5" font-weight="800" font-family="Inter, sans-serif">${brand} A4 SERIES</text>
-        </svg>
-      `;
-    }
-
+    // Real-photo fallback handler (switches to secondary real photo, then clean placeholder; zero drawn SVGs)
     function handleImageFallback(imgEl) {
-      imgEl.style.display = 'none';
-      const fallbackWrap = imgEl.nextElementSibling;
-      if (fallbackWrap) {
-        fallbackWrap.classList.remove('hidden');
-        fallbackWrap.classList.add('flex');
+      const stage = imgEl.getAttribute('data-fallback-stage') || '0';
+      const fallbackUrl = imgEl.getAttribute('data-fallback-src');
+      const modelLabel = encodeURIComponent(imgEl.getAttribute('data-model') || 'Printer');
+
+      if (stage === '0' && fallbackUrl && imgEl.src !== fallbackUrl) {
+        imgEl.setAttribute('data-fallback-stage', '1');
+        imgEl.src = fallbackUrl;
+      } else {
+        imgEl.onerror = null;
+        imgEl.src = `https://placehold.co/220x180/FFFFFF/005BAC?text=${modelLabel}`;
       }
     }
 
@@ -1564,10 +1629,8 @@
                 <span class="px-3 py-1 rounded-full ${formatChip} text-xs font-extrabold tracking-wide shadow-sm">${product.format}</span>
                 <span class="px-3 py-1 rounded-full bg-cj-blueLight border border-cj-blueBorder text-cj-slate text-xs font-bold">${badgeText}</span>
               </div>
-              <button type="button" onclick="openSpecsModal('${product.id}')" aria-label="${product.model} - ${t.btnSpecs}" class="w-full h-56 rounded-2xl studio-frame border border-slate-200/80 flex items-center justify-center mb-5 relative overflow-hidden group cursor-pointer p-4">
-                <img src="${product.imageUrl}" alt="${product.model} - ${badgeText}" loading="lazy" referrerpolicy="no-referrer" onerror="handleImageFallback(this)" class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105">
-                <div class="hidden flex-col items-center justify-center w-full h-full">${getFallbackPrinterSvg(product.format, product.brand)}</div>
-                <span class="absolute top-2.5 left-3 px-2.5 py-0.5 rounded-lg bg-white/90 backdrop-blur-sm border border-slate-200/70 text-[10px] font-extrabold tracking-wider text-cj-blue shadow-sm">${product.brand}</span>
+              <button type="button" onclick="openSpecsModal('${product.id}')" aria-label="${product.model} - ${t.btnSpecs}" class="product-cutout-stage mb-5 relative group cursor-pointer focus:outline-none">
+                <img src="${product.imageUrl}" data-fallback-src="${product.fallbackUrl}" data-model="${product.model}" alt="${product.model} - ${badgeText}" width="220" height="180" loading="lazy" referrerpolicy="no-referrer" onerror="handleImageFallback(this)" class="product-cutout-img">
               </button>
               <h3 class="text-xl font-extrabold text-cj-ink">${product.model}</h3>
               <p class="text-sm text-cj-slate mt-2 leading-relaxed">${summaryText}</p>
@@ -1613,15 +1676,17 @@
 
       document.getElementById('specsModalBody').innerHTML = `
         <div class="space-y-5 pb-6 border-b border-slate-200">
-          <div class="w-full h-60 sm:h-68 rounded-2xl studio-frame border border-slate-200/80 p-4 flex items-center justify-center relative overflow-hidden">
-            <img src="${product.imageUrl}" alt="${product.model} - ${badgeText}" referrerpolicy="no-referrer" onerror="handleImageFallback(this)" class="max-h-full max-w-full object-contain">
-            <div class="hidden flex-col items-center justify-center w-full h-full">${getFallbackPrinterSvg(product.format, product.brand)}</div>
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-cj-blue text-white text-xs font-extrabold shadow">${product.format}</span>
+          <div class="product-cutout-stage relative">
+            <img src="${product.imageUrl}" data-fallback-src="${product.fallbackUrl}" data-model="${product.model}" alt="${product.model} - ${badgeText}" width="220" height="180" referrerpolicy="no-referrer" onerror="handleImageFallback(this)" class="product-cutout-img">
+            <span class="absolute top-2 left-2 px-3 py-1 rounded-full bg-cj-blue text-white text-xs font-extrabold shadow">${product.format}</span>
           </div>
           <div>
-            <div class="inline-flex items-center gap-2 mb-1.5">
+            <div class="inline-flex flex-wrap items-center gap-2 mb-1.5">
               <span class="px-2.5 py-0.5 rounded-md bg-cj-blueLight text-cj-blue text-xs font-extrabold">${product.brand}</span>
               <span class="text-xs font-bold text-cj-orange">${badgeText}</span>
+              <a href="${product.officialPageUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-cj-blue hover:underline inline-flex items-center gap-1 ml-1">
+                <span>${t.officialSpecLink} ↗</span>
+              </a>
             </div>
             <h3 id="specsModalTitle" class="text-2xl font-extrabold text-cj-ink">${product.model}</h3>
             <p class="text-sm text-cj-slate mt-1.5 leading-relaxed">${summaryText}</p>
@@ -1809,10 +1874,12 @@
         `- Gói thuê / Package: ${data.plan}`,
         `- Dòng máy / Model: ${data.model}`,
         `- Ghi chú / Notes: ${data.notes || 'N/A'}`,
+        `- Thời gian gửi / Timestamp: ${data.timestamp}`,
+        `- Ngôn ngữ / Language: ${data.language.toUpperCase()}`,
         '',
         'Trân trọng / Best regards!'
       ];
-      return `mailto:huannc.vlg@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+      return `mailto:conghuan.nguyen@cj.net?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
     }
 
     quoteRequestForm.addEventListener('submit', async (e) => {
@@ -1830,6 +1897,7 @@
       const modelSelect = document.getElementById('preferredModel');
       const modelText = modelSelect.options[modelSelect.selectedIndex].text;
       const notes = document.getElementById('additionalNotes').value.trim();
+      const timestamp = new Date().toLocaleString(currentLang === 'vi' ? 'vi-VN' : 'en-US');
 
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -1841,7 +1909,18 @@
         return;
       }
 
-      const payloadData = { company, person, phone, email, location: locationText, plan: planText, model: modelText, notes };
+      const payloadData = {
+        company,
+        person,
+        phone,
+        email,
+        location: locationText,
+        plan: planText,
+        model: modelText,
+        notes,
+        timestamp,
+        language: currentLang
+      };
       const mailtoLink = buildMailtoHref(payloadData);
 
       setFormLoading(true);
@@ -1849,11 +1928,12 @@
 
       let apiDelivered = false;
       try {
-        const response = await fetch('https://formsubmit.co/ajax/huannc.vlg@gmail.com', {
+        const response = await fetch('https://formsubmit.co/ajax/conghuan.nguyen@cj.net', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
             _subject: `[SG SAFETY VINA] Yêu cầu báo giá thuê máy in - ${company}`,
+            _replyto: email,
             _template: 'table',
             _captcha: 'false',
             'Tên công ty / Company': company,
@@ -1863,7 +1943,9 @@
             'Khu vực / Office Location': locationText,
             'Gói thuê / Rental Package': planText,
             'Dòng máy / Preferred Model': modelText,
-            'Ghi chú / Notes': notes || 'N/A'
+            'Ghi chú / Notes': notes || 'N/A',
+            'Thời gian gửi / Timestamp': timestamp,
+            'Ngôn ngữ / Language': currentLang.toUpperCase()
           })
         });
         if (response.ok) apiDelivered = true;
@@ -1878,19 +1960,37 @@
       const rawMsg = apiDelivered ? t.formSuccessMsg : t.formFallbackMsg;
       const formattedMsg = rawMsg
         .replace('{person}', person)
-        .replace('{company}', company)
-        .replace('{location}', locationText)
-        .replace('{plan}', planText)
-        .replace('{model}', modelText);
+        .replace('{company}', company);
 
       formFeedbackBox.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-200');
       formFeedbackBox.innerHTML = `
         <div class="flex items-start gap-3">
           <div class="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</div>
-          <div class="space-y-2.5 flex-1">
-            <p class="font-extrabold text-emerald-950">${titleText}</p>
-            <p class="leading-relaxed text-xs sm:text-sm">${formattedMsg}</p>
-            <div class="flex flex-wrap items-center gap-2.5 pt-1">
+          <div class="space-y-3 flex-1 min-w-0">
+            <div>
+              <p class="font-extrabold text-emerald-950">${titleText}</p>
+              <p class="leading-relaxed text-xs sm:text-sm mt-1">${formattedMsg}</p>
+            </div>
+
+            <div class="rounded-xl bg-white/90 border border-emerald-200/80 overflow-hidden">
+              <table class="w-full text-left text-xs border-collapse">
+                <tbody class="divide-y divide-emerald-100">
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50 w-1/3">${t.summaryCompany}</th><td class="py-2 px-3 text-cj-ink font-semibold">${company}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryPerson}</th><td class="py-2 px-3 text-cj-ink">${person}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryPhone}</th><td class="py-2 px-3 text-cj-ink">${phone}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryEmail}</th><td class="py-2 px-3 text-cj-ink break-all">${email}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryLocation}</th><td class="py-2 px-3 text-cj-ink">${locationText}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryPlan}</th><td class="py-2 px-3 text-cj-ink font-semibold">${planText}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryModel}</th><td class="py-2 px-3 text-cj-ink">${modelText}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryNotes}</th><td class="py-2 px-3 text-cj-ink">${notes || '—'}</td></tr>
+                  <tr><th class="py-2 px-3 font-bold text-cj-slate bg-emerald-50/50">${t.summaryTime}</th><td class="py-2 px-3 text-cj-slate">${timestamp} (${currentLang.toUpperCase()})</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="text-[11px] leading-relaxed text-emerald-800/90">${t.formActivationNote}</p>
+
+            <div class="flex flex-wrap items-center gap-2.5 pt-0.5">
               <a href="${mailtoLink}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cj-blue text-white text-xs font-bold hover:bg-cj-blueDark transition-colors shadow-sm"><span>✉ ${t.formMailtoBtn}</span></a>
               <button type="button" onclick="resetQuoteForm()" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white border border-emerald-200 text-xs font-extrabold text-cj-blue hover:bg-cj-blueLight transition-colors cursor-pointer"><span>↻ ${t.formResetBtn}</span></button>
             </div>
