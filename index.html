@@ -223,14 +223,14 @@
     /* Fixed 200x280 Real Product Photo Stage (Clean Background-Removed Cutout) */
     .product-cutout-stage {
       width: 100%;
-      height: 296px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(248, 251, 255, 0.88) 100%);
+      height: 304px;
+      background: #FFFFFF;
       border: 1px solid #E2ECF7;
       border-radius: 16px;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 8px;
+      padding: 12px;
       overflow: hidden;
     }
 
@@ -244,6 +244,7 @@
       object-fit: contain;
       object-position: center;
       background: transparent;
+      mix-blend-mode: multiply;
       filter: drop-shadow(0 12px 18px rgba(15, 23, 42, 0.12));
       transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
     }
@@ -364,7 +365,7 @@
 
             <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-0.5">
               <a href="#quote-form" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl text-sm font-bold btn-cj-primary inline-flex items-center justify-center gap-2">
-                <span data-i18n="heroCtaPrimary">Đăng ký nhận báo giá</span>
+                <span data-i18n="heroCtaPrimary">Tư vấn qua Zalo &amp; Hotline</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -955,206 +956,46 @@
   <!-- EMBEDDED JAVASCRIPT -->
   <script>
     // =========================================================================
-    // REAL PRODUCT PHOTOGRAPHY (6 UPLOADED FILES) & CANVAS BACKGROUND REMOVAL
-    // Fixed 200px x 280px real product photos with transparent cutout output.
+    // EXACT 6 GOOGLE DRIVE UPLOADED PRODUCT IMAGES (200px x 280px CUTOUTS)
     // =========================================================================
-    const UPLOADED_PRODUCT_IMAGES = {
-      'sindoh-d422': {
-        primaryUrl: 'D422_2.webp',
-        fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konica_Minolta_Bizhub_C454e_photocopier.jpg?width=600',
-        officialPageUrl: 'https://www.sindoh.com/support/download/d422'
-      },
-      'sindoh-d332': {
-        primaryUrl: 'D332_2.jfif',
-        fallbackUrl: 'https://topica.mn/web/image/product.template/5840/image_1024',
-        officialPageUrl: 'https://www.sindoh.com/en/business/printing-solution/printers/multifunction-printers/d332'
-      },
-      'hp-9010': {
-        primaryUrl: 'hp-9010_2.png',
-        fallbackUrl: 'https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c06253520.png',
-        officialPageUrl: 'https://www.hp.com/vn-vi/products/printers/product-details/product-specifications/23918444'
-      },
-      'hp-8210': {
-        primaryUrl: 'HP 8210.png',
-        fallbackUrl: 'https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c05056479.png',
-        officialPageUrl: 'https://www.hp.com/vn-vi/products/printers/product-details/product-specifications/10935333'
-      },
-      'canon-mb2720': {
-        primaryUrl: 'Canon MB2720.png',
-        fallbackUrl: 'https://s7d1.scene7.com/is/image/canon/0958C002_maxify-mb2720_primary?fmt=png-alpha',
-        officialPageUrl: 'https://www.usa.canon.com/shop/p/maxify-mb2720'
-      },
-      'epson-l8050': {
-        primaryUrl: 'Epson L8050.jpg',
-        fallbackUrl: 'https://www.cecomsa.com/web/image/product.template/85989/image_1024',
-        officialPageUrl: 'https://www.epson.com.vn/Gia-%C4%91%C3%ACnh/M%C3%A1y-in/Gia-%C4%91%C3%ACnh/Epson-EcoTank-L8050-Ink-Tank-Printer/p/C11CK37501'
-      }
+    const PRODUCT_GOOGLE_DRIVE_IDS = {
+      'sindoh-d422': '1jS-u0yUrh9DyT8ubwKhWYTPo8Jy5fJS2',
+      'sindoh-d332': '1Xa-SODZFXvrWtNHFjEGiIGlDdsAi20vI',
+      'hp-9010': '1uEcbefrOeh615-6ixQ_CRsguL8Yp34mG',
+      'hp-8210': '1B1TTYf4cJnU9sUBBuJcyTACagjSpc_V5',
+      'canon-mb2720': '1tmah5tS99YjGdIk7K-FoTZdohwPMevfc',
+      'epson-l8050': '146cOL9Dnpoq2RfUVpra0_fXLTiBL7pZC'
     };
 
-    // Cache of processed transparent PNG data URLs per product ID
-    const transparentCutoutCache = {};
+    const OFFICIAL_SPEC_URLS = {
+      'sindoh-d422': 'https://www.sindoh.com/support/download/d422',
+      'sindoh-d332': 'https://www.sindoh.com/en/business/printing-solution/printers/multifunction-printers/d332',
+      'hp-9010': 'https://www.hp.com/vn-vi/products/printers/product-details/product-specifications/23918444',
+      'hp-8210': 'https://www.hp.com/vn-vi/products/printers/product-details/product-specifications/10935333',
+      'canon-mb2720': 'https://www.usa.canon.com/shop/p/maxify-mb2720',
+      'epson-l8050': 'https://www.epson.com.vn/Gia-%C4%91%C3%ACnh/M%C3%A1y-in/Gia-%C4%91%C3%ACnh/Epson-EcoTank-L8050-Ink-Tank-Printer/p/C11CK37501'
+    };
 
-    // =========================================================================
-    // HTML5 CANVAS EDGE FLOOD-FILL BACKGROUND REMOVER + ANTI-ALIAS EDGE FEATHER
-    // Removes exterior white/near-white background pixels (including JPG/JFIF)
-    // while preserving white printer body panels inside the device silhouette.
-    // =========================================================================
-    function removeWhiteBackgroundToTransparentPng(imgEl) {
-      if (!imgEl || imgEl.getAttribute('data-cutout-done') === '1') return;
-      const productId = imgEl.getAttribute('data-product-id');
+    function getDrivePrimaryUrl(driveId) {
+      return `https://drive.google.com/thumbnail?id=${driveId}&sz=w1000`;
+    }
 
-      if (productId && transparentCutoutCache[productId]) {
-        imgEl.setAttribute('data-cutout-done', '1');
-        imgEl.src = transparentCutoutCache[productId];
-        return;
-      }
+    // Multi-stage Google Drive fallback handler (no crossorigin attribute so Drive images load seamlessly)
+    function handleDriveImageError(imgEl) {
+      const stage = imgEl.getAttribute('data-error-stage') || '0';
+      const driveId = imgEl.getAttribute('data-drive-id') || '';
+      const modelName = imgEl.getAttribute('data-model') || 'Printer';
 
-      const naturalW = imgEl.naturalWidth;
-      const naturalH = imgEl.naturalHeight;
-      if (!naturalW || !naturalH) return;
-
-      try {
-        // Scale down oversized source images for fast, crisp 200x280 retina output
-        const maxDim = 640;
-        const scale = Math.min(1, maxDim / Math.max(naturalW, naturalH));
-        const w = Math.max(1, Math.round(naturalW * scale));
-        const h = Math.max(1, Math.round(naturalH * scale));
-
-        const canvas = document.createElement('canvas');
-        canvas.width = w;
-        canvas.height = h;
-        const ctx = canvas.getContext('2d', { willReadFrequently: true });
-        ctx.drawImage(imgEl, 0, 0, w, h);
-
-        const imageData = ctx.getImageData(0, 0, w, h);
-        const data = imageData.data;
-        const totalPixels = w * h;
-        const visited = new Uint8Array(totalPixels);
-        const isBackground = new Uint8Array(totalPixels);
-        const queue = new Int32Array(totalPixels);
-        let head = 0;
-        let tail = 0;
-
-        // Detect near-white background pixels (handles JPEG compression noise & soft floor shadow)
-        function isNearWhiteBg(idx) {
-          const offset = idx * 4;
-          const a = data[offset + 3];
-          if (a < 25) return true;
-          const r = data[offset];
-          const g = data[offset + 1];
-          const b = data[offset + 2];
-          const minCh = Math.min(r, g, b);
-          const maxCh = Math.max(r, g, b);
-          const spread = maxCh - minCh;
-          return minCh >= 226 && spread <= 22;
-        }
-
-        // Seed flood-fill from all 4 outer borders
-        for (let x = 0; x < w; x++) {
-          const topIdx = x;
-          const botIdx = (h - 1) * w + x;
-          if (!visited[topIdx] && isNearWhiteBg(topIdx)) {
-            visited[topIdx] = 1;
-            isBackground[topIdx] = 1;
-            queue[tail++] = topIdx;
-          }
-          if (!visited[botIdx] && isNearWhiteBg(botIdx)) {
-            visited[botIdx] = 1;
-            isBackground[botIdx] = 1;
-            queue[tail++] = botIdx;
-          }
-        }
-        for (let y = 1; y < h - 1; y++) {
-          const leftIdx = y * w;
-          const rightIdx = y * w + (w - 1);
-          if (!visited[leftIdx] && isNearWhiteBg(leftIdx)) {
-            visited[leftIdx] = 1;
-            isBackground[leftIdx] = 1;
-            queue[tail++] = leftIdx;
-          }
-          if (!visited[rightIdx] && isNearWhiteBg(rightIdx)) {
-            visited[rightIdx] = 1;
-            isBackground[rightIdx] = 1;
-            queue[tail++] = rightIdx;
-          }
-        }
-
-        // 4-directional BFS flood-fill across exterior background
-        while (head < tail) {
-          const curr = queue[head++];
-          const cx = curr % w;
-          const cy = (curr - cx) / w;
-
-          if (cx > 0) {
-            const n = curr - 1;
-            if (!visited[n] && isNearWhiteBg(n)) {
-              visited[n] = 1;
-              isBackground[n] = 1;
-              queue[tail++] = n;
-            }
-          }
-          if (cx < w - 1) {
-            const n = curr + 1;
-            if (!visited[n] && isNearWhiteBg(n)) {
-              visited[n] = 1;
-              isBackground[n] = 1;
-              queue[tail++] = n;
-            }
-          }
-          if (cy > 0) {
-            const n = curr - w;
-            if (!visited[n] && isNearWhiteBg(n)) {
-              visited[n] = 1;
-              isBackground[n] = 1;
-              queue[tail++] = n;
-            }
-          }
-          if (cy < h - 1) {
-            const n = curr + w;
-            if (!visited[n] && isNearWhiteBg(n)) {
-              visited[n] = 1;
-              isBackground[n] = 1;
-              queue[tail++] = n;
-            }
-          }
-        }
-
-        // Set background alpha = 0 and feather boundary pixels for smooth anti-aliased edges
-        for (let y = 0; y < h; y++) {
-          for (let x = 0; x < w; x++) {
-            const idx = y * w + x;
-            const offset = idx * 4;
-            if (isBackground[idx]) {
-              data[offset + 3] = 0;
-            } else {
-              let bgNeighbors = 0;
-              if (x > 0 && isBackground[idx - 1]) bgNeighbors++;
-              if (x < w - 1 && isBackground[idx + 1]) bgNeighbors++;
-              if (y > 0 && isBackground[idx - w]) bgNeighbors++;
-              if (y < h - 1 && isBackground[idx + w]) bgNeighbors++;
-
-              if (bgNeighbors > 0) {
-                const lum = (data[offset] + data[offset + 1] + data[offset + 2]) / 3;
-                if (lum > 185) {
-                  const keepRatio = Math.max(0.22, 1 - (lum - 185) / 85);
-                  data[offset + 3] = Math.round(data[offset + 3] * keepRatio);
-                }
-              }
-            }
-          }
-        }
-
-        ctx.putImageData(imageData, 0, 0);
-        const cutoutDataUrl = canvas.toDataURL('image/png');
-        if (productId) {
-          transparentCutoutCache[productId] = cutoutDataUrl;
-        }
-        imgEl.setAttribute('data-cutout-done', '1');
-        imgEl.src = cutoutDataUrl;
-      } catch (err) {
-        // Fallback if a cross-origin URL restricts pixel readback
-        imgEl.setAttribute('data-cutout-done', '1');
-        imgEl.style.mixBlendMode = 'multiply';
+      if (stage === '0' && driveId) {
+        imgEl.setAttribute('data-error-stage', '1');
+        imgEl.src = `https://lh3.googleusercontent.com/d/${driveId}=w1000`;
+      } else if (stage === '1' && driveId) {
+        imgEl.setAttribute('data-error-stage', '2');
+        imgEl.src = `https://drive.google.com/uc?export=view&id=${driveId}`;
+      } else {
+        imgEl.onerror = null;
+        imgEl.setAttribute('data-error-stage', '3');
+        imgEl.src = `https://placehold.co/200x280/FFFFFF/005BAC?text=${encodeURIComponent(modelName)}`;
       }
     }
 
@@ -1171,7 +1012,7 @@
         heroBadge: 'Chuẩn Tập đoàn CJ • Hà Nội & TP. Hồ Chí Minh',
         heroHeadline: 'Cho thuê máy in văn phòng <span class="cj-gradient-text">A3 &amp; A4 trọn gói</span> cho doanh nghiệp Hàn Quốc',
         heroSubheadline: 'Đầy đủ chức năng <strong>Photocopy, Scan, In đen trắng, In màu và Fax</strong>. Đầu tư ban đầu 0 VNĐ, mực in chính hãng miễn phí và cam kết kỹ thuật tận nơi trong 2–4 giờ tại Hà Nội &amp; TP.HCM.',
-        heroCtaPrimary: 'Đăng ký nhận báo giá',
+        heroCtaPrimary: 'Tư vấn qua Zalo & Hotline',
         heroCtaSecondary: 'Xem danh mục sản phẩm',
         heroTrust1Val: '2–4 Giờ',
         heroTrust1Lbl: 'Cam kết SLA',
@@ -1231,7 +1072,7 @@
         filterA3: 'Khổ A3 (2)',
         filterA4: 'Khổ A4 (4)',
         btnSpecs: 'Xem thông số',
-        btnSelectModel: 'Chọn thuê máy này',
+        btnSelectModel: 'Chọn tư vấn',
         modalSpecsHeading: 'Thông số kỹ thuật nổi bật',
         modalIncludedHeading: 'Quyền lợi trọn gói từ SG SAFETY VINA (CJ Group):',
         modalIncludedList: [
@@ -1239,7 +1080,7 @@
           'Hỗ trợ kỹ thuật tận nơi theo SLA 2–4 giờ tại Hà Nội & TP. Hồ Chí Minh.',
           'Miễn phí giao hàng, lắp đặt, cài đặt mạng và hướng dẫn sử dụng.'
         ],
-        modalSelectBtn: 'Chọn thuê dòng máy này',
+        modalSelectBtn: 'Chọn tư vấn dòng máy này',
         officialSpecLink: 'Trang hãng',
         pricingTag: 'Chi phí tối ưu • Không phát sinh ẩn',
         pricingTitle: 'Bảng Giá Gói Thuê Máy In Doanh Nghiệp',
@@ -1342,7 +1183,7 @@
         heroBadge: 'CJ Group Standard • Hanoi & Ho Chi Minh City',
         heroHeadline: 'All-in-One <span class="cj-gradient-text">A3 &amp; A4 Printer Rental</span> for Korean Enterprises',
         heroSubheadline: 'Complete <strong>Photocopy, Scan, B&amp;W Print, Color Print, and Fax</strong> capabilities. 0 VND upfront CAPEX, free genuine toner, and 2–4 hour onsite technical SLA in Hanoi &amp; HCMC.',
-        heroCtaPrimary: 'Request a Quote',
+        heroCtaPrimary: 'Consult via Zalo & Hotline',
         heroCtaSecondary: 'Browse Products',
         heroTrust1Val: '2–4 Hours',
         heroTrust1Lbl: 'Onsite SLA',
@@ -1410,7 +1251,7 @@
           '2–4 hour onsite technical SLA across Hanoi & Ho Chi Minh City.',
           'Free delivery, network setup, and staff onboarding training.'
         ],
-        modalSelectBtn: 'Select This Model for Quote',
+        modalSelectBtn: 'Select This Model for Consultation',
         officialSpecLink: 'Official Spec',
         pricingTag: 'Predictable OPEX • All-Inclusive',
         pricingTitle: 'Enterprise Printer Rental Plans',
@@ -1511,9 +1352,8 @@
         format: 'A3',
         recommendedPlan: 'plan-enterprise',
         selectValue: 'Sindoh D422 (A3 Color MFP)',
-        imageUrl: UPLOADED_PRODUCT_IMAGES['sindoh-d422'].primaryUrl,
-        fallbackUrl: UPLOADED_PRODUCT_IMAGES['sindoh-d422'].fallbackUrl,
-        officialPageUrl: UPLOADED_PRODUCT_IMAGES['sindoh-d422'].officialPageUrl,
+        driveId: PRODUCT_GOOGLE_DRIVE_IDS['sindoh-d422'],
+        officialPageUrl: OFFICIAL_SPEC_URLS['sindoh-d422'],
         badgeVi: 'Flagship Hàn Quốc • A3 Màu',
         badgeEn: 'Korean Flagship • A3 Color',
         tagsVi: ['Copy', 'In màu & Đen trắng', 'Scan mạng', 'Fax'],
@@ -1544,9 +1384,8 @@
         format: 'A3',
         recommendedPlan: 'plan-enterprise',
         selectValue: 'Sindoh D332 (A3 Color MFP)',
-        imageUrl: UPLOADED_PRODUCT_IMAGES['sindoh-d332'].primaryUrl,
-        fallbackUrl: UPLOADED_PRODUCT_IMAGES['sindoh-d332'].fallbackUrl,
-        officialPageUrl: UPLOADED_PRODUCT_IMAGES['sindoh-d332'].officialPageUrl,
+        driveId: PRODUCT_GOOGLE_DRIVE_IDS['sindoh-d332'],
+        officialPageUrl: OFFICIAL_SPEC_URLS['sindoh-d332'],
         badgeVi: 'A3 Màu nhỏ gọn • Văn phòng',
         badgeEn: 'Compact A3 Color • Office',
         tagsVi: ['Copy', 'In màu & Đen trắng', 'Scan', 'Fax'],
@@ -1577,9 +1416,8 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'HP OfficeJet Pro 9010 (A4 All-in-One)',
-        imageUrl: UPLOADED_PRODUCT_IMAGES['hp-9010'].primaryUrl,
-        fallbackUrl: UPLOADED_PRODUCT_IMAGES['hp-9010'].fallbackUrl,
-        officialPageUrl: UPLOADED_PRODUCT_IMAGES['hp-9010'].officialPageUrl,
+        driveId: PRODUCT_GOOGLE_DRIVE_IDS['hp-9010'],
+        officialPageUrl: OFFICIAL_SPEC_URLS['hp-9010'],
         badgeVi: 'Đa năng thông minh • A4',
         badgeEn: 'Smart All-in-One • A4',
         tagsVi: ['In màu', 'Copy', 'Scan 2 mặt', 'Fax'],
@@ -1610,9 +1448,8 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'HP OfficeJet Pro 8210 (A4 Color Printer)',
-        imageUrl: UPLOADED_PRODUCT_IMAGES['hp-8210'].primaryUrl,
-        fallbackUrl: UPLOADED_PRODUCT_IMAGES['hp-8210'].fallbackUrl,
-        officialPageUrl: UPLOADED_PRODUCT_IMAGES['hp-8210'].officialPageUrl,
+        driveId: PRODUCT_GOOGLE_DRIVE_IDS['hp-8210'],
+        officialPageUrl: OFFICIAL_SPEC_URLS['hp-8210'],
         badgeVi: 'In màu tốc độ cao • A4',
         badgeEn: 'High-Speed Business • A4',
         tagsVi: ['In màu tốc độ cao', 'In 2 mặt', 'LAN / Wi-Fi'],
@@ -1643,9 +1480,8 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'Canon MAXIFY MB2720 (A4 Color MFP)',
-        imageUrl: UPLOADED_PRODUCT_IMAGES['canon-mb2720'].primaryUrl,
-        fallbackUrl: UPLOADED_PRODUCT_IMAGES['canon-mb2720'].fallbackUrl,
-        officialPageUrl: UPLOADED_PRODUCT_IMAGES['canon-mb2720'].officialPageUrl,
+        driveId: PRODUCT_GOOGLE_DRIVE_IDS['canon-mb2720'],
+        officialPageUrl: OFFICIAL_SPEC_URLS['canon-mb2720'],
         badgeVi: 'Nhóm làm việc • 500 tờ',
         badgeEn: 'Workgroup • 500-Sheet',
         tagsVi: ['In màu', 'Copy', 'Scan', 'Fax', 'Khay kép 500 tờ'],
@@ -1676,9 +1512,8 @@
         format: 'A4',
         recommendedPlan: 'plan-a4',
         selectValue: 'Epson EcoTank L8050 (A4 6-Color EcoTank)',
-        imageUrl: UPLOADED_PRODUCT_IMAGES['epson-l8050'].primaryUrl,
-        fallbackUrl: UPLOADED_PRODUCT_IMAGES['epson-l8050'].fallbackUrl,
-        officialPageUrl: UPLOADED_PRODUCT_IMAGES['epson-l8050'].officialPageUrl,
+        driveId: PRODUCT_GOOGLE_DRIVE_IDS['epson-l8050'],
+        officialPageUrl: OFFICIAL_SPEC_URLS['epson-l8050'],
         badgeVi: '6 màu đồ họa & ảnh • A4',
         badgeEn: '6-Color Photo & Doc • A4',
         tagsVi: ['6 màu sắc nét', '5760 dpi', 'Wi-Fi', 'EcoTank'],
@@ -1704,25 +1539,6 @@
       }
     ];
 
-    // Real-photo fallback handler (switches to secondary real photo, then clean 200x280 placeholder)
-    function handleImageFallback(imgEl) {
-      const stage = imgEl.getAttribute('data-fallback-stage') || '0';
-      const fallbackUrl = imgEl.getAttribute('data-fallback-src');
-      const modelLabel = encodeURIComponent(imgEl.getAttribute('data-model') || 'Printer');
-
-      if (stage === '0' && fallbackUrl && imgEl.src !== fallbackUrl) {
-        imgEl.setAttribute('data-fallback-stage', '1');
-        imgEl.removeAttribute('data-cutout-done');
-        imgEl.crossOrigin = 'anonymous';
-        imgEl.src = fallbackUrl;
-      } else {
-        imgEl.onerror = null;
-        imgEl.onload = null;
-        imgEl.style.mixBlendMode = 'multiply';
-        imgEl.src = `https://placehold.co/200x280/FFFFFF/005BAC?text=${modelLabel}`;
-      }
-    }
-
     let currentLang = 'vi';
     let currentFilter = 'all';
     let activeModalProductId = null;
@@ -1741,8 +1557,7 @@
         const summaryText = currentLang === 'vi' ? product.summaryVi : product.summaryEn;
         const tags = currentLang === 'vi' ? product.tagsVi : product.tagsEn;
         const formatChip = product.format === 'A3' ? 'bg-cj-blue text-white' : 'bg-cj-orange text-white';
-        const imgSrc = transparentCutoutCache[product.id] || product.imageUrl;
-        const cutoutAttr = transparentCutoutCache[product.id] ? 'data-cutout-done="1"' : '';
+        const primaryImgUrl = getDrivePrimaryUrl(product.driveId);
 
         return `
           <article class="glass-card rounded-[22px] p-5 flex flex-col justify-between">
@@ -1752,7 +1567,7 @@
                 <span class="px-2.5 py-0.5 rounded-full bg-cj-blueLight border border-cj-blueBorder text-cj-slate text-xs font-bold">${badgeText}</span>
               </div>
               <button type="button" onclick="openSpecsModal('${product.id}')" aria-label="${product.model} - ${t.btnSpecs}" class="product-cutout-stage mb-3.5 relative group cursor-pointer focus:outline-none">
-                <img src="${imgSrc}" data-product-id="${product.id}" data-fallback-src="${product.fallbackUrl}" data-model="${product.model}" ${cutoutAttr} alt="${product.model} - ${badgeText}" width="200" height="280" loading="lazy" onload="removeWhiteBackgroundToTransparentPng(this)" onerror="handleImageFallback(this)" class="product-cutout-img">
+                <img src="${primaryImgUrl}" data-drive-id="${product.driveId}" data-model="${product.model}" data-error-stage="0" alt="${product.model} - ${badgeText}" width="200" height="280" loading="lazy" onerror="handleDriveImageError(this)" class="product-cutout-img">
               </button>
               <h3 class="text-lg sm:text-xl font-extrabold text-cj-ink leading-tight">${product.model}</h3>
               <p class="text-sm text-cj-slate mt-1.5 leading-snug">${summaryText}</p>
@@ -1795,14 +1610,13 @@
       const badgeText = currentLang === 'vi' ? product.badgeVi : product.badgeEn;
       const summaryText = currentLang === 'vi' ? product.summaryVi : product.summaryEn;
       const specs = currentLang === 'vi' ? product.specsVi : product.specsEn;
-      const imgSrc = transparentCutoutCache[product.id] || product.imageUrl;
-      const cutoutAttr = transparentCutoutCache[product.id] ? 'data-cutout-done="1"' : '';
+      const primaryImgUrl = getDrivePrimaryUrl(product.driveId);
 
       document.getElementById('specsModalBody').innerHTML = `
         <div class="space-y-5 pb-6 border-b border-slate-200">
           <div class="product-cutout-stage relative">
-            <img src="${imgSrc}" data-product-id="${product.id}" data-fallback-src="${product.fallbackUrl}" data-model="${product.model}" ${cutoutAttr} alt="${product.model} - ${badgeText}" width="200" height="280" onload="removeWhiteBackgroundToTransparentPng(this)" onerror="handleImageFallback(this)" class="product-cutout-img">
-            <span class="absolute top-2 left-2 px-3 py-1 rounded-full bg-cj-blue text-white text-xs font-extrabold shadow">${product.format}</span>
+            <img src="${primaryImgUrl}" data-drive-id="${product.driveId}" data-model="${product.model}" data-error-stage="0" alt="${product.model} - ${badgeText}" width="200" height="280" onerror="handleDriveImageError(this)" class="product-cutout-img">
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-cj-blue text-white text-xs font-extrabold shadow">${product.format}</span>
           </div>
           <div>
             <div class="inline-flex flex-wrap items-center gap-2 mb-1.5">
@@ -1964,44 +1778,39 @@
     // -----------------------------------------------------------------------
     // DIRECT CONSULTATION CONFIGURATION PREVIEW & CLIPBOARD COPY HELPER
     // -----------------------------------------------------------------------
-    function getSelectedConfigurationText() {
-      const t = translations[currentLang];
-      const locationSelect = document.getElementById('officeLocation');
-      const planSelect = document.getElementById('rentalPlan');
-      const modelSelect = document.getElementById('preferredModel');
-
-      const locationText = locationSelect ? locationSelect.options[locationSelect.selectedIndex].text : '';
-      const planText = planSelect ? planSelect.options[planSelect.selectedIndex].text : '';
-      const modelText = modelSelect ? modelSelect.options[modelSelect.selectedIndex].text : '';
-
-      return t.copyTemplate
-        .replace('{location}', locationText)
-        .replace('{plan}', planText)
-        .replace('{model}', modelText);
-    }
-
     function updateConfigurationPreview() {
-      const previewEl = document.getElementById('configPreviewText');
-      if (!previewEl) return;
       const locationSelect = document.getElementById('officeLocation');
       const planSelect = document.getElementById('rentalPlan');
       const modelSelect = document.getElementById('preferredModel');
+      const previewEl = document.getElementById('configPreviewText');
+      if (!locationSelect || !planSelect || !modelSelect || !previewEl) return;
 
-      const locationText = locationSelect ? locationSelect.options[locationSelect.selectedIndex].text : '';
-      const planText = planSelect ? planSelect.options[planSelect.selectedIndex].text : '';
-      const modelText = modelSelect ? modelSelect.options[modelSelect.selectedIndex].text : '';
+      const locationText = locationSelect.options[locationSelect.selectedIndex].text;
+      const planText = planSelect.options[planSelect.selectedIndex].text;
+      const modelText = modelSelect.options[modelSelect.selectedIndex].text;
 
       previewEl.textContent = `${locationText} • ${planText} • ${modelText}`;
     }
 
     function copySelectedConfig() {
       const t = translations[currentLang];
-      const textToCopy = getSelectedConfigurationText();
+      const locationSelect = document.getElementById('officeLocation');
+      const planSelect = document.getElementById('rentalPlan');
+      const modelSelect = document.getElementById('preferredModel');
       const toastEl = document.getElementById('copyFeedbackToast');
+      if (!locationSelect || !planSelect || !modelSelect) return;
+
+      const locationText = locationSelect.options[locationSelect.selectedIndex].text;
+      const planText = planSelect.options[planSelect.selectedIndex].text;
+      const modelText = modelSelect.options[modelSelect.selectedIndex].text;
+
+      const formattedText = t.copyTemplate
+        .replace('{location}', locationText)
+        .replace('{plan}', planText)
+        .replace('{model}', modelText);
 
       const tempTextarea = document.createElement('textarea');
-      tempTextarea.value = textToCopy;
-      tempTextarea.setAttribute('readonly', '');
+      tempTextarea.value = formattedText;
       tempTextarea.style.position = 'fixed';
       tempTextarea.style.opacity = '0';
       document.body.appendChild(tempTextarea);
@@ -2014,8 +1823,7 @@
       if (toastEl) {
         toastEl.textContent = t.copySuccessMsg;
         toastEl.classList.remove('hidden');
-        clearTimeout(window._copyToastTimer);
-        window._copyToastTimer = setTimeout(() => {
+        setTimeout(() => {
           toastEl.classList.add('hidden');
         }, 4500);
       }
@@ -2029,6 +1837,17 @@
       } catch (err) {}
       setLanguage(initialLang);
     })();
+
+    // Expose all interactive handlers cleanly on window
+    window.setLanguage = setLanguage;
+    window.filterProducts = filterProducts;
+    window.openSpecsModal = openSpecsModal;
+    window.closeSpecsModal = closeSpecsModal;
+    window.selectModelForQuote = selectModelForQuote;
+    window.selectPlanForQuote = selectPlanForQuote;
+    window.updateConfigurationPreview = updateConfigurationPreview;
+    window.copySelectedConfig = copySelectedConfig;
+    window.handleDriveImageError = handleDriveImageError;
   </script>
 </body>
 </html>
