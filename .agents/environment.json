@@ -1,0 +1,9 @@
+{
+  "install": "python3 --version && node --version && test -f index.html",
+  "terminals": [
+    {
+      "name": "Static Dev Server",
+      "command": "python3 -m http.server 8000"
+    }
+  ]
+}
