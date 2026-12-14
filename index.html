@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" class="scroll-smooth">
+<html lang="vi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,866 +7,641 @@
   <meta name="description" content="CÔNG TY SG SAFETY VINA (trực thuộc Tập đoàn CJ) - Dịch vụ cho thuê máy in, máy photocopy A3/A4 đa chức năng trọn gói dành cho doanh nghiệp Hàn Quốc và FDI tại Hà Nội và TP. Hồ Chí Minh.">
 
   <!-- Website Favicon & Apple Touch Icon (SG SAFETY VINA Monogram) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23005BAC'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='800'%3ESG%3C/text%3E%3C/svg%3E">
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23005BAC'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='800'%3ESG%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23004B93'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='26' font-weight='800'%3ESG%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23004B93'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='26' font-weight='800'%3ESG%3C/text%3E%3C/svg%3E">
 
-  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <!-- Google Fonts: Be Vietnam Pro for crisp Vietnamese & English display typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Inter"', 'sans-serif'],
-            display: ['"Plus Jakarta Sans"', '"Inter"', 'sans-serif'],
-          },
-          colors: {
-            cj: {
-              blue: '#005BAC',
-              blueDark: '#004382',
-              blueLight: '#F0F7FF',
-              blueBorder: '#E0EEFF',
-              red: '#E60012',
-              redLight: '#FFF1F2',
-              orange: '#F37021',
-              orangeLight: '#FFF6EE',
-              ink: '#0F172A',
-              slate: '#334155',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Preload Flagship Hero Cutout -->
+  <link rel="preload" as="image" href="assets/products/sindoh-d422.png">
 
-  <!-- Embedded CSS: CJ Group Palette, Bright Airy SaaS Glassmorphism & Smooth Motion -->
-  <style>
-    :root {
-      --cj-blue: #005BAC;
-      --cj-red: #E60012;
-      --cj-orange: #F37021;
-      --cj-ink: #0F172A;
-      --cj-slate: #334155;
-      --cj-bg-tint: #F0F7FF;
-    }
-
-    html, body {
-      font-family: 'Inter', sans-serif;
-      color: var(--cj-ink);
-      background-color: #FFFFFF;
-      overflow-x: hidden;
-    }
-
-    h1, h2, h3, h4 {
-      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-    }
-
-    .saas-hero-mesh {
-      background:
-        radial-gradient(circle at 10% 14%, rgba(0, 91, 172, 0.10) 0%, transparent 42%),
-        radial-gradient(circle at 90% 12%, rgba(230, 0, 18, 0.07) 0%, transparent 36%),
-        radial-gradient(circle at 82% 85%, rgba(243, 112, 33, 0.09) 0%, transparent 40%),
-        linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 55%, #F0F7FF 100%);
-    }
-
-    .saas-alt-mesh {
-      background:
-        radial-gradient(circle at 92% 10%, rgba(0, 91, 172, 0.06) 0%, transparent 38%),
-        radial-gradient(circle at 8% 90%, rgba(243, 112, 33, 0.06) 0%, transparent 38%),
-        #F7FAFE;
-    }
-
-    .glass-header {
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid rgba(0, 91, 172, 0.10);
-      box-shadow: 0 4px 24px -8px rgba(15, 23, 42, 0.06);
-    }
-
-    .glass-card {
-      background: rgba(255, 255, 255, 0.84);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(224, 238, 255, 0.95);
-      box-shadow:
-        0 10px 30px -10px rgba(0, 91, 172, 0.08),
-        0 4px 12px -4px rgba(15, 23, 42, 0.04);
-      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
-                  box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
-                  border-color 0.32s ease;
-    }
-
-    .glass-card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(0, 91, 172, 0.28);
-      box-shadow:
-        0 20px 42px -12px rgba(0, 91, 172, 0.15),
-        0 8px 20px -6px rgba(243, 112, 33, 0.08);
-    }
-
-    .glass-card-featured {
-      background: linear-gradient(160deg, rgba(255, 255, 255, 0.98) 0%, rgba(240, 247, 255, 0.94) 100%);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1.5px solid rgba(0, 91, 172, 0.42);
-      box-shadow:
-        0 24px 48px -14px rgba(0, 91, 172, 0.18),
-        0 0 0 4px rgba(0, 91, 172, 0.07);
-      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease;
-    }
-
-    .glass-card-featured:hover {
-      transform: translateY(-6px);
-      box-shadow:
-        0 28px 56px -12px rgba(0, 91, 172, 0.24),
-        0 0 0 5px rgba(243, 112, 33, 0.12);
-    }
-
-    .cj-gradient-text {
-      background: linear-gradient(115deg, #005BAC 0%, #E60012 58%, #F37021 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .btn-cj-primary {
-      background: linear-gradient(135deg, #005BAC 0%, #0072CE 58%, #F37021 125%);
-      background-size: 160% 160%;
-      background-position: 0% 50%;
-      color: #FFFFFF;
-      box-shadow: 0 10px 24px -6px rgba(0, 91, 172, 0.38);
-      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .btn-cj-primary:hover {
-      background-position: 100% 50%;
-      transform: translateY(-2px);
-      box-shadow: 0 16px 32px -8px rgba(230, 0, 18, 0.30);
-    }
-
-    .btn-cj-outline {
-      background: rgba(255, 255, 255, 0.90);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(0, 91, 172, 0.22);
-      color: #005BAC;
-      box-shadow: 0 6px 16px -6px rgba(15, 23, 42, 0.07);
-      transition: all 0.26s ease;
-    }
-
-    .btn-cj-outline:hover {
-      background: #FFFFFF;
-      border-color: #005BAC;
-      transform: translateY(-2px);
-      box-shadow: 0 12px 24px -8px rgba(0, 91, 172, 0.16);
-    }
-
-    .btn-zalo {
-      background: linear-gradient(135deg, #0068FF 0%, #0052CC 100%);
-      color: #FFFFFF;
-      box-shadow: 0 8px 20px -6px rgba(0, 104, 255, 0.42);
-      transition: all 0.26s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .btn-zalo:hover {
-      background: linear-gradient(135deg, #0074FF 0%, #004BB8 100%);
-      transform: translateY(-1.5px);
-      box-shadow: 0 14px 28px -6px rgba(0, 104, 255, 0.54);
-    }
-
-    @keyframes zaloPulseRing {
-      0% { transform: scale(0.95); opacity: 0.68; }
-      75% { transform: scale(1.48); opacity: 0; }
-      100% { transform: scale(1.48); opacity: 0; }
-    }
-
-    .zalo-pulse-ring {
-      animation: zaloPulseRing 2.3s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-
-    .lang-pill-wrap {
-      background: #F0F7FF;
-      border: 1px solid #D5E6FA;
-    }
-
-    .lang-pill-btn {
-      transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .lang-pill-btn.active {
-      background: #005BAC;
-      color: #FFFFFF;
-      box-shadow: 0 3px 10px -2px rgba(0, 91, 172, 0.42);
-    }
-
-    .filter-pill-btn {
-      transition: all 0.24s ease;
-    }
-
-    .filter-pill-btn.active {
-      background: #005BAC;
-      color: #FFFFFF;
-      box-shadow: 0 8px 18px -6px rgba(0, 91, 172, 0.38);
-    }
-
-    .studio-frame {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-    }
-
-    /* Fixed 200x280 Real Product Photo Stage (Clean Background-Removed Cutout) */
-    .product-cutout-stage {
-      width: 100%;
-      height: 304px;
-      background: #FFFFFF;
-      border: 1px solid #E2ECF7;
-      border-radius: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px;
-      overflow: hidden;
-    }
-
-    .product-cutout-img {
-      width: 200px;
-      height: 280px;
-      min-width: 200px;
-      min-height: 280px;
-      max-width: 200px;
-      max-height: 280px;
-      object-fit: contain;
-      object-position: center;
-      background: transparent;
-      mix-blend-mode: multiply;
-      filter: drop-shadow(0 12px 18px rgba(15, 23, 42, 0.12));
-      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
-    }
-
-    .group:hover .product-cutout-img {
-      transform: scale(1.045);
-      filter: drop-shadow(0 16px 24px rgba(0, 91, 172, 0.16));
-    }
-
-    .modal-backdrop {
-      background: rgba(15, 23, 42, 0.48);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-
-    @keyframes floatGentle {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    .animate-float-gentle {
-      animation: floatGentle 5.5s ease-in-out infinite;
-    }
-  </style>
+  <!-- Design System Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="antialiased selection:bg-cj-blueLight selection:text-cj-blue">
+<body>
 
-  <!-- 1. STICKY GLASSMORPHIC HEADER (CLEAN: LOGO, NAV, VI/EN, COMPACT ZALO) -->
-  <header class="fixed top-0 inset-x-0 z-50 glass-header">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-[74px] gap-2">
+  <!-- 1. STICKY HEADER -->
+  <header id="siteHeader" class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-link" aria-label="SG SAFETY VINA">
+        <div class="brand-mark">SG</div>
+        <div class="brand-text">
+          <span class="brand-name">SG SAFETY <span>VINA</span></span>
+          <span data-i18n="brandSubtitle" class="brand-sub">Trực thuộc Tập đoàn CJ</span>
+        </div>
+      </a>
 
-        <!-- Brand Identity (No CJ Logo; Member Company Text Retained) -->
-        <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-cj-blue text-white shadow-sm flex items-center justify-center font-extrabold text-sm sm:text-base tracking-tight group-hover:scale-105 transition-transform">
-            SG
-          </div>
-          <div class="flex flex-col">
-            <span class="text-sm sm:text-lg font-extrabold tracking-tight text-cj-ink leading-none">
-              SG SAFETY <span class="text-cj-blue">VINA</span>
-            </span>
-            <span data-i18n="brandSubtitle" class="text-[10px] sm:text-[11px] font-semibold text-cj-red tracking-wide mt-1">
-              Trực thuộc Tập đoàn CJ
-            </span>
-          </div>
-        </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#products" data-i18n="navProducts">Sản phẩm</a>
+        <a href="#about" data-i18n="navAbout">Giới thiệu</a>
+        <a href="#features" data-i18n="navFeatures">Tính năng</a>
+        <a href="#pricing" data-i18n="navPricing">Bảng giá</a>
+        <a href="#process" data-i18n="navProcess">Quy trình</a>
+        <a href="#quote-form" data-i18n="navContact">Liên hệ</a>
+      </nav>
 
-        <!-- Desktop Navigation Links -->
-        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-cj-slate" aria-label="Main navigation">
-          <a href="#about" data-i18n="navAbout" class="hover:text-cj-blue transition-colors">Giới thiệu</a>
-          <a href="#features" data-i18n="navFeatures" class="hover:text-cj-blue transition-colors">Tính năng</a>
-          <a href="#products" data-i18n="navProducts" class="hover:text-cj-blue transition-colors">Sản phẩm</a>
-          <a href="#pricing" data-i18n="navPricing" class="hover:text-cj-blue transition-colors">Bảng giá</a>
-          <a href="#process" data-i18n="navProcess" class="hover:text-cj-blue transition-colors">Quy trình</a>
-          <a href="#quote-form" data-i18n="navContact" class="hover:text-cj-blue transition-colors">Liên hệ</a>
-        </nav>
-
-        <!-- Right Controls: VI/EN Switcher + Compact Zalo 0900 123 456 + Mobile Hamburger -->
-        <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-          <div class="lang-pill-wrap inline-flex items-center p-0.5 sm:p-1 rounded-full" role="group" aria-label="Language switcher">
-            <button type="button" id="langBtnVi" onclick="setLanguage('vi')" class="lang-pill-btn active px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-bold cursor-pointer" aria-pressed="true">VI</button>
-            <button type="button" id="langBtnEn" onclick="setLanguage('en')" class="lang-pill-btn px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-bold text-cj-slate hover:text-cj-blue cursor-pointer" aria-pressed="false">EN</button>
-          </div>
-
-          <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" aria-label="Zalo 0971 838 858" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-xl sm:rounded-2xl text-[11px] sm:text-xs font-extrabold btn-zalo whitespace-nowrap">
-            <span class="px-1.5 py-0.5 rounded-md bg-white text-[#0068FF] text-[10px] font-black leading-none tracking-tight">Zalo</span>
-            <span>0971 838 858</span>
-          </a>
-
-          <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden p-2 sm:p-2.5 rounded-xl bg-cj-blueLight text-cj-blue border border-cj-blueBorder hover:bg-blue-100 transition-colors cursor-pointer">
-            <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-            <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" id="langBtnVi" class="lang-btn active" onclick="setLanguage('vi')" aria-pressed="true">VI</button>
+          <button type="button" id="langBtnEn" class="lang-btn" onclick="setLanguage('en')" aria-pressed="false">EN</button>
         </div>
 
+        <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" aria-label="Zalo 0971 838 858" class="btn btn--zalo header-zalo">
+          <span class="zalo-chip">Zalo</span>
+          <span class="header-zalo-num">0971 838 858</span>
+        </a>
+
+        <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg id="menuIconOpen" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="is-hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
       </div>
     </div>
 
-    <nav id="mobileMenu" style="display: none;" aria-label="Mobile navigation" class="lg:hidden bg-white/95 backdrop-blur-xl border-t border-slate-200/80 shadow-xl">
-      <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col divide-y divide-slate-100 text-sm font-semibold text-cj-ink">
-        <a href="#about" data-i18n="navAbout" class="mobile-nav-link py-3 px-2 rounded-lg hover:bg-cj-blueLight hover:text-cj-blue transition-colors">Giới thiệu</a>
-        <a href="#features" data-i18n="navFeatures" class="mobile-nav-link py-3 px-2 rounded-lg hover:bg-cj-blueLight hover:text-cj-blue transition-colors">Tính năng</a>
-        <a href="#products" data-i18n="navProducts" class="mobile-nav-link py-3 px-2 rounded-lg hover:bg-cj-blueLight hover:text-cj-blue transition-colors">Sản phẩm</a>
-        <a href="#pricing" data-i18n="navPricing" class="mobile-nav-link py-3 px-2 rounded-lg hover:bg-cj-blueLight hover:text-cj-blue transition-colors">Bảng giá</a>
-        <a href="#process" data-i18n="navProcess" class="mobile-nav-link py-3 px-2 rounded-lg hover:bg-cj-blueLight hover:text-cj-blue transition-colors">Quy trình</a>
-        <a href="#quote-form" data-i18n="navContact" class="mobile-nav-link py-3 px-2 rounded-lg hover:bg-cj-blueLight hover:text-cj-blue transition-colors">Liên hệ</a>
+    <nav id="mobileMenu" class="mobile-drawer" aria-label="Mobile navigation">
+      <div class="mobile-drawer-nav">
+        <a href="#products" data-i18n="navProducts" class="mobile-nav-link">Sản phẩm</a>
+        <a href="#about" data-i18n="navAbout" class="mobile-nav-link">Giới thiệu</a>
+        <a href="#features" data-i18n="navFeatures" class="mobile-nav-link">Tính năng</a>
+        <a href="#pricing" data-i18n="navPricing" class="mobile-nav-link">Bảng giá</a>
+        <a href="#process" data-i18n="navProcess" class="mobile-nav-link">Quy trình</a>
+        <a href="#quote-form" data-i18n="navContact" class="mobile-nav-link">Liên hệ</a>
       </div>
     </nav>
   </header>
 
   <main>
-    <!-- 2. HERO SECTION -->
-    <section class="relative saas-hero-mesh pt-24 pb-11 lg:pt-28 lg:pb-14 overflow-hidden">
-      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-cj-blue/10 blur-3xl"></div>
-      <div class="pointer-events-none absolute top-1/2 -left-24 w-80 h-80 rounded-full bg-cj-orange/10 blur-3xl"></div>
+    <!-- 2. EDITORIAL PRODUCT-HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span data-i18n="heroBadge" class="eyebrow">Chuẩn Tập đoàn CJ • Hà Nội &amp; TP. Hồ Chí Minh</span>
 
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-center">
-          <div class="lg:col-span-6 space-y-4 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-cj-blueBorder shadow-sm text-xs sm:text-sm font-bold text-cj-blue">
-              <span class="relative flex h-2.5 w-2.5">
-                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cj-red opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cj-red"></span>
+          <h1 data-i18n="heroHeadline" class="hero-title">
+            Cho thuê máy in văn phòng <span class="hero-title-accent">A3 &amp; A4 trọn gói</span> cho doanh nghiệp Hàn Quốc
+          </h1>
+
+          <p data-i18n="heroSubheadline" class="hero-desc">
+            Đầy đủ chức năng <strong>Photocopy, Scan, In đen trắng, In màu và Fax</strong>. Đầu tư ban đầu 0 VNĐ, mực in chính hãng miễn phí và cam kết kỹ thuật tận nơi trong 2–4 giờ tại Hà Nội &amp; TP.HCM.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#quote-form" class="btn btn--primary">
+              <span data-i18n="heroCtaPrimary">Tư vấn qua Zalo &amp; Hotline</span>
+              <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="#products" class="btn btn--secondary">
+              <span data-i18n="heroCtaSecondary">Xem danh mục sản phẩm</span>
+              <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-trust-strip">
+            <div>
+              <p data-i18n="heroTrust1Val" class="trust-item-val trust-item-val--blue">2–4 Giờ</p>
+              <p data-i18n="heroTrust1Lbl" class="trust-item-lbl">Cam kết SLA tận nơi</p>
+            </div>
+            <div>
+              <p data-i18n="heroTrust2Val" class="trust-item-val">0 VNĐ</p>
+              <p data-i18n="heroTrust2Lbl" class="trust-item-lbl">Chi phí đầu tư ban đầu</p>
+            </div>
+            <div>
+              <p data-i18n="heroTrust3Val" class="trust-item-val">100%</p>
+              <p data-i18n="heroTrust3Lbl" class="trust-item-lbl">Mực chính hãng &amp; bảo trì</p>
+            </div>
+            <div>
+              <p data-i18n="heroTrust4Val" class="trust-item-val">HN &amp; HCM</p>
+              <p data-i18n="heroTrust4Lbl" class="trust-item-lbl">Lắp đặt nhanh 24 giờ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Studio Hardware Showcase (Real Transparent PNG Cutouts) -->
+        <div class="hero-showcase">
+          <div class="hero-stage">
+            <div class="hero-stage-top">
+              <span class="stage-badge">
+                <span class="stage-badge-dot"></span>
+                <span id="heroStageBadge">Flagship Hàn Quốc • A3 Màu</span>
               </span>
-              <span data-i18n="heroBadge">Chuẩn Tập đoàn CJ • Hà Nội &amp; TP. Hồ Chí Minh</span>
+              <span id="heroStageFormat" class="stage-format-tag">A3 COLOR MFP</span>
             </div>
 
-            <h1 data-i18n="heroHeadline" class="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-cj-ink tracking-tight leading-[1.15]">
-              Cho thuê máy in văn phòng <span class="cj-gradient-text">A3 &amp; A4 trọn gói</span> cho doanh nghiệp Hàn Quốc
-            </h1>
+            <div class="hero-visual-canvas">
+              <div class="hero-pedestal-shadow"></div>
+              <img
+                id="heroProductImg"
+                src="assets/products/sindoh-d422.png"
+                alt="Sindoh D422 — Máy photocopy màu đa năng A3"
+                class="hero-product-img"
+                style="cursor: pointer;"
+                onclick="openHeroActiveSpecs()"
+              >
+            </div>
 
-            <p data-i18n="heroSubheadline" class="text-sm sm:text-base text-cj-slate leading-normal max-w-2xl mx-auto lg:mx-0">
-              Đầy đủ chức năng <strong>Photocopy, Scan, In đen trắng, In màu và Fax</strong>. Đầu tư ban đầu 0 VNĐ, mực in chính hãng miễn phí và cam kết kỹ thuật tận nơi trong 2–4 giờ tại Hà Nội &amp; TP.HCM.
+            <div class="hero-stage-footer">
+              <div class="hero-model-meta">
+                <h2 id="heroModelName">Sindoh D422</h2>
+                <p id="heroModelHighlight">36 trang/phút • Copy, In màu, Scan mạng, Fax</p>
+              </div>
+              <div class="hero-stage-price">
+                <p id="heroModelPrice" class="hero-stage-price-val">Từ 990.000đ</p>
+                <p id="heroModelPriceSub" data-i18n="heroPriceSuffix" class="hero-stage-price-sub">/ tháng • Trọn gói mực</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick 4-Model Switcher with Real Transparent Thumbnails -->
+          <div id="heroSwitcher" class="hero-switcher" role="tablist" aria-label="Featured printer preview"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OEM AUTHORIZED PARTNERS STRIP -->
+    <div class="oem-bar">
+      <div class="container oem-bar-inner">
+        <span data-i18n="oemStripLabel" class="oem-bar-label">Thiết bị chính hãng từ các đối tác toàn cầu</span>
+        <div class="oem-logos" aria-label="Hardware OEM partners">
+          <span class="oem-logo">SINDOH</span>
+          <span class="oem-logo">HP</span>
+          <span class="oem-logo">CANON</span>
+          <span class="oem-logo">EPSON</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. FEATURED PRODUCTS CATALOG (REAL NO-BACKGROUND CUTOUTS) -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="catalog-top reveal">
+          <div class="section-header">
+            <span data-i18n="productsTag" class="eyebrow">Danh mục thiết bị chính hãng</span>
+            <h2 data-i18n="productsTitle" class="section-title">6 Dòng Máy In &amp; Photocopy Tiêu Biểu</h2>
+            <p data-i18n="productsSubtitle" class="section-subtitle">
+              Kết hợp linh hoạt máy photocopy màu A3 chuẩn Hàn Quốc Sindoh và các dòng máy in A4 tốc độ cao từ HP, Canon, Epson.
             </p>
-
-            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-0.5">
-              <a href="#quote-form" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl text-sm font-bold btn-cj-primary inline-flex items-center justify-center gap-2">
-                <span data-i18n="heroCtaPrimary">Tư vấn qua Zalo &amp; Hotline</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </a>
-              <a href="#products" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl text-sm font-bold btn-cj-outline inline-flex items-center justify-center gap-2">
-                <span data-i18n="heroCtaSecondary">Xem danh mục sản phẩm</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-                </svg>
-              </a>
-            </div>
-
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2">
-              <div class="rounded-2xl bg-white/80 border border-cj-blueBorder px-3 py-2 text-center lg:text-left">
-                <p data-i18n="heroTrust1Val" class="text-sm sm:text-base font-extrabold text-cj-blue leading-tight">2–4 Giờ</p>
-                <p data-i18n="heroTrust1Lbl" class="text-[11px] font-medium text-cj-slate mt-0.5">Cam kết SLA</p>
-              </div>
-              <div class="rounded-2xl bg-white/80 border border-cj-blueBorder px-3 py-2 text-center lg:text-left">
-                <p data-i18n="heroTrust2Val" class="text-sm sm:text-base font-extrabold text-cj-red leading-tight">0 VNĐ</p>
-                <p data-i18n="heroTrust2Lbl" class="text-[11px] font-medium text-cj-slate mt-0.5">Chi phí đầu tư</p>
-              </div>
-              <div class="rounded-2xl bg-white/80 border border-cj-blueBorder px-3 py-2 text-center lg:text-left">
-                <p data-i18n="heroTrust3Val" class="text-sm sm:text-base font-extrabold text-cj-orange leading-tight">100%</p>
-                <p data-i18n="heroTrust3Lbl" class="text-[11px] font-medium text-cj-slate mt-0.5">Mực &amp; bảo trì</p>
-              </div>
-              <div class="rounded-2xl bg-white/80 border border-cj-blueBorder px-3 py-2 text-center lg:text-left">
-                <p data-i18n="heroTrust4Val" class="text-sm sm:text-base font-extrabold text-cj-ink leading-tight">HN &amp; HCM</p>
-                <p data-i18n="heroTrust4Lbl" class="text-[11px] font-medium text-cj-slate mt-0.5">Phục vụ nhanh</p>
-              </div>
-            </div>
           </div>
 
-          <div class="lg:col-span-6 relative">
-            <div class="glass-card rounded-[24px] p-5 sm:p-6 relative z-10">
-              <div class="flex items-center justify-between gap-3 pb-3.5 mb-4 border-b border-slate-200/80">
-                <div class="flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-xl bg-cj-blue text-white flex items-center justify-center shadow-md shrink-0">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p data-i18n="heroCardTag" class="text-[11px] font-bold uppercase tracking-wider text-cj-orange">Managed Print Service • CJ Group</p>
-                    <h2 data-i18n="heroCardTitle" class="text-base sm:text-lg font-extrabold text-cj-ink leading-tight">Chỉ Số Vận Hành Doanh Nghiệp</h2>
-                  </div>
-                </div>
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200 shrink-0">
-                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                  <span data-i18n="heroCardStatus">Sẵn sàng</span>
-                </span>
-              </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter printers by paper size">
+            <button type="button" id="filterBtnAll" class="filter-tab active" onclick="filterProducts('all')" data-i18n="filterAll">Tất cả (6)</button>
+            <button type="button" id="filterBtnA3" class="filter-tab" onclick="filterProducts('A3')" data-i18n="filterA3">Khổ A3 (2)</button>
+            <button type="button" id="filterBtnA4" class="filter-tab" onclick="filterProducts('A4')" data-i18n="filterA4">Khổ A4 (4)</button>
+          </div>
+        </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div class="rounded-2xl p-3.5 bg-gradient-to-br from-cj-blueLight to-white border border-cj-blueBorder">
-                  <p data-i18n="metric1Label" class="text-xs font-bold text-cj-slate">Gói Văn phòng A4</p>
-                  <p data-i18n="metric1Val" class="text-lg sm:text-xl font-extrabold text-cj-blue mt-0.5">800.000đ<span class="text-xs font-semibold text-cj-slate">/tháng</span></p>
-                  <p data-i18n="metric1Sub" class="text-xs text-cj-slate mt-0.5">HP, Canon, Epson chính hãng</p>
-                </div>
+        <div id="productGrid" class="product-grid"></div>
+      </div>
+    </section>
 
-                <div class="rounded-2xl p-3.5 bg-gradient-to-br from-cj-redLight to-white border border-red-100">
-                  <p data-i18n="metric2Label" class="text-xs font-bold text-cj-slate">Gói Doanh nghiệp A3/A4</p>
-                  <p data-i18n="metric2Val" class="text-lg sm:text-xl font-extrabold text-cj-red mt-0.5">Từ 990.000đ<span class="text-xs font-semibold text-cj-slate">/tháng</span></p>
-                  <p data-i18n="metric2Sub" class="text-xs text-cj-slate mt-0.5">Sindoh D332 / D422 chuẩn Hàn</p>
-                </div>
+    <!-- 4. ABOUT COMPANY SECTION -->
+    <section id="about" class="section section--tinted">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span data-i18n="aboutTag" class="eyebrow">Về chúng tôi • CJ Group Member</span>
+          <h2 data-i18n="aboutTitle" class="section-title">CÔNG TY SG SAFETY VINA (Trực thuộc Tập đoàn CJ)</h2>
+          <p data-i18n="aboutDesc1">
+            Là thành viên chính thức của <strong>Tập đoàn CJ (Hàn Quốc)</strong>, <strong>SG SAFETY VINA</strong> chuyên cung cấp giải pháp cho thuê máy in, máy photocopy và quản lý thiết bị văn phòng chuyên nghiệp cho các tập đoàn Hàn Quốc, nhà máy và văn phòng FDI tại Hà Nội và TP. Hồ Chí Minh.
+          </p>
+          <p data-i18n="aboutDesc2">
+            Kế thừa tiêu chuẩn quản trị khắt khe của Tập đoàn CJ, chúng tôi đảm bảo hệ thống in ấn vận hành ổn định liên tục, bảo mật tài liệu và minh bạch chi phí mỗi tháng.
+          </p>
 
-                <div class="rounded-2xl p-3.5 bg-gradient-to-br from-cj-orangeLight to-white border border-orange-100">
-                  <p data-i18n="metric3Label" class="text-xs font-bold text-cj-slate">Độ ổn định thiết bị</p>
-                  <p class="text-lg sm:text-xl font-extrabold text-cj-orange mt-0.5">99.5% Uptime</p>
-                  <p data-i18n="metric3Sub" class="text-xs text-cj-slate mt-0.5">Đổi máy tương đương khi lỗi lặp</p>
-                </div>
-
-                <div class="rounded-2xl p-3.5 bg-gradient-to-br from-slate-50 to-white border border-slate-200/80">
-                  <p data-i18n="metric4Label" class="text-xs font-bold text-cj-slate">Hỗ trợ đa ngôn ngữ</p>
-                  <p class="text-lg sm:text-xl font-extrabold text-cj-ink mt-0.5">KR • VN • EN</p>
-                  <p data-i18n="metric4Sub" class="text-xs text-cj-slate mt-0.5">Hợp đồng &amp; hóa đơn VAT chuẩn</p>
-                </div>
-              </div>
-
-              <div class="mt-4 pt-3.5 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2">
-                <span data-i18n="oemStripLabel" class="text-xs font-bold uppercase tracking-wider text-cj-slate/80">Đối tác phần cứng:</span>
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="px-2.5 py-1 rounded-lg bg-cj-blueLight text-cj-blue text-xs font-extrabold">SINDOH</span>
-                  <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-700 text-xs font-extrabold">HP</span>
-                  <span class="px-2.5 py-1 rounded-lg bg-cj-redLight text-cj-red text-xs font-extrabold">CANON</span>
-                  <span class="px-2.5 py-1 rounded-lg bg-cj-orangeLight text-cj-orange text-xs font-extrabold">EPSON</span>
-                </div>
-              </div>
+          <div class="about-metrics">
+            <div>
+              <p class="about-metric-num">150+</p>
+              <p data-i18n="aboutStat1" class="about-metric-lbl">Doanh nghiệp Hàn Quốc &amp; FDI</p>
             </div>
-
-            <div class="hidden sm:flex items-center gap-2.5 absolute -bottom-4 -right-2 z-20 glass-card rounded-2xl px-3.5 py-2 animate-float-gentle">
-              <div class="w-8 h-8 rounded-xl bg-cj-blue text-white flex items-center justify-center font-extrabold text-xs shadow">SG</div>
-              <div>
-                <p class="text-xs font-extrabold text-cj-ink leading-tight">SG SAFETY VINA</p>
-                <p data-i18n="brandSubtitle" class="text-[11px] font-medium text-cj-slate leading-tight">Trực thuộc Tập đoàn CJ</p>
-              </div>
+            <div>
+              <p class="about-metric-num">99.5%</p>
+              <p data-i18n="aboutStatUptime" class="about-metric-lbl">Độ ổn định thiết bị Uptime</p>
+            </div>
+            <div>
+              <p class="about-metric-num">24/7</p>
+              <p data-i18n="aboutStat2" class="about-metric-lbl">Hỗ trợ kỹ thuật &amp; cấp mực</p>
             </div>
           </div>
+        </div>
+
+        <div class="pillars-list reveal">
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+            </div>
+            <h3 data-i18n="pillar1Title">Quản trị chuẩn Tập đoàn CJ</h3>
+            <p data-i18n="pillar1Desc">Thiết bị kiểm định chặt chẽ, tuân thủ tiêu chuẩn bảo mật tài liệu và chất lượng dịch vụ đồng bộ của Tập đoàn CJ.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <h3 data-i18n="pillar2Title">Cam kết SLA chuẩn Hàn Quốc</h3>
+            <p data-i18n="pillar2Desc">Kỹ thuật viên xử lý sự cố tận nơi trong 2–4 giờ, giao tiếp đa ngôn ngữ Hàn – Việt – Anh thuận tiện.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" /></svg>
+            </div>
+            <h3 data-i18n="pillar3Title">Hợp đồng &amp; VAT minh bạch</h3>
+            <p data-i18n="pillar3Desc">Hợp đồng song ngữ chuẩn doanh nghiệp FDI, không chi phí ẩn và xuất hóa đơn VAT điện tử đúng hẹn hàng tháng.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+            </div>
+            <h3 data-i18n="pillar4Title">Kho máy sẵn tại HN &amp; TP.HCM</h3>
+            <p data-i18n="pillar4Desc">Nguồn máy và vật tư dự phòng luôn sẵn kho tại hai miền, đáp ứng lắp đặt nhanh trong 24 giờ cho văn phòng &amp; KCN.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 3. ABOUT COMPANY SECTION -->
-    <section id="about" class="py-11 lg:py-14 bg-white scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
-          <div class="lg:col-span-5 space-y-3.5">
-            <span data-i18n="aboutTag" class="inline-block px-3.5 py-1 rounded-full bg-cj-blueLight text-cj-blue text-xs font-extrabold uppercase tracking-wider">Về chúng tôi • CJ Group Member</span>
-            <h2 data-i18n="aboutTitle" class="text-2xl sm:text-3xl font-extrabold text-cj-ink tracking-tight leading-tight">CÔNG TY SG SAFETY VINA (Trực thuộc Tập đoàn CJ)</h2>
-            <p data-i18n="aboutDesc1" class="text-sm sm:text-base text-cj-slate leading-normal">Là thành viên chính thức của <strong>Tập đoàn CJ (Hàn Quốc)</strong>, <strong>SG SAFETY VINA</strong> chuyên cung cấp giải pháp cho thuê máy in, máy photocopy và quản lý thiết bị văn phòng chuyên nghiệp cho các tập đoàn Hàn Quốc, nhà máy và văn phòng FDI tại Hà Nội và TP. Hồ Chí Minh.</p>
-            <p data-i18n="aboutDesc2" class="text-sm text-cj-slate leading-normal">Kế thừa tiêu chuẩn quản trị khắt khe của Tập đoàn CJ, chúng tôi đảm bảo hệ thống in ấn vận hành ổn định liên tục, bảo mật tài liệu và minh bạch chi phí mỗi tháng.</p>
-            <div class="grid grid-cols-2 gap-3 pt-1">
-              <div class="rounded-2xl bg-cj-blueLight/70 border border-cj-blueBorder p-3.5">
-                <p class="text-xl sm:text-2xl font-extrabold text-cj-blue leading-tight">150+</p>
-                <p data-i18n="aboutStat1" class="text-xs font-semibold text-cj-slate mt-0.5 leading-snug">Doanh nghiệp Hàn Quốc &amp; FDI</p>
-              </div>
-              <div class="rounded-2xl bg-cj-orangeLight/70 border border-orange-100 p-3.5">
-                <p class="text-xl sm:text-2xl font-extrabold text-cj-orange leading-tight">24/7</p>
-                <p data-i18n="aboutStat2" class="text-xs font-semibold text-cj-slate mt-0.5 leading-snug">Hỗ trợ kỹ thuật &amp; cấp mực</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="glass-card rounded-2xl p-5">
-              <div class="w-10 h-10 rounded-xl bg-cj-blueLight text-cj-blue flex items-center justify-center mb-3">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
-              </div>
-              <h3 data-i18n="pillar1Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Quản trị chuẩn Tập đoàn CJ</h3>
-              <p data-i18n="pillar1Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Thiết bị kiểm định chặt chẽ, tuân thủ tiêu chuẩn bảo mật tài liệu và chất lượng dịch vụ đồng bộ của Tập đoàn CJ.</p>
-            </div>
-            <div class="glass-card rounded-2xl p-5">
-              <div class="w-10 h-10 rounded-xl bg-cj-redLight text-cj-red flex items-center justify-center mb-3">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-              </div>
-              <h3 data-i18n="pillar2Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Cam kết SLA chuẩn Hàn Quốc</h3>
-              <p data-i18n="pillar2Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Kỹ thuật viên xử lý sự cố tận nơi trong 2–4 giờ, giao tiếp đa ngôn ngữ Hàn – Việt – Anh thuận tiện.</p>
-            </div>
-            <div class="glass-card rounded-2xl p-5">
-              <div class="w-10 h-10 rounded-xl bg-cj-orangeLight text-cj-orange flex items-center justify-center mb-3">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" /></svg>
-              </div>
-              <h3 data-i18n="pillar3Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Hợp đồng &amp; VAT minh bạch</h3>
-              <p data-i18n="pillar3Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Hợp đồng song ngữ chuẩn doanh nghiệp FDI, không chi phí ẩn và xuất hóa đơn VAT điện tử đúng hẹn hàng tháng.</p>
-            </div>
-            <div class="glass-card rounded-2xl p-5">
-              <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center mb-3">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
-              </div>
-              <h3 data-i18n="pillar4Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Kho máy sẵn tại HN &amp; TP.HCM</h3>
-              <p data-i18n="pillar4Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Nguồn máy và vật tư dự phòng luôn sẵn kho tại hai miền, đáp ứng lắp đặt nhanh trong 24 giờ cho văn phòng &amp; KCN.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. KEY FEATURES SECTION -->
-    <section id="features" class="py-11 lg:py-14 saas-alt-mesh scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-7 lg:mb-8">
-          <span data-i18n="featuresTag" class="inline-block px-3.5 py-1 rounded-full bg-white border border-cj-blueBorder text-cj-blue text-xs font-extrabold uppercase tracking-wider mb-2">Tính năng toàn diện</span>
-          <h2 data-i18n="featuresTitle" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-cj-ink tracking-tight leading-tight">Đầy Đủ Chức Năng Văn Phòng Trong Một Hệ Thống</h2>
-          <p data-i18n="featuresSubtitle" class="mt-2 text-sm sm:text-base text-cj-slate leading-normal">Tối ưu hiệu suất xử lý hồ sơ hàng ngày với thiết bị đa năng và dịch vụ bảo trì trọn gói từ SG SAFETY VINA.</p>
+    <!-- 5. CORE CAPABILITIES SECTION -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span data-i18n="featuresTag" class="eyebrow eyebrow--center">Tính năng toàn diện</span>
+          <h2 data-i18n="featuresTitle" class="section-title">Đầy Đủ Chức Năng Văn Phòng Trong Một Hệ Thống</h2>
+          <p data-i18n="featuresSubtitle" class="section-subtitle">
+            Tối ưu hiệu suất xử lý hồ sơ hàng ngày với thiết bị đa năng và dịch vụ bảo trì trọn gói từ SG SAFETY VINA.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-cj-blueLight text-cj-blue flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" /></svg>
+        <div class="features-grid reveal">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" /></svg>
             </div>
-            <h3 data-i18n="feat1Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Photocopy 2 mặt tốc độ cao</h3>
-            <p data-i18n="feat1Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Bộ nạp bản gốc tự động (ADF) đảo mặt thông minh, chia bộ điện tử nhanh chóng cho hợp đồng và hồ sơ dự thầu.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 7.5h-.75A2.25 2.25 0 004.5 9.75v7.5a2.25 2.25 0 002.25 2.25h7.5a2.25 2.25 0 002.25-2.25v-7.5a2.25 2.25 0 00-2.25-2.25h-.75m0-3l-3-3m0 0l-3 3m3-3v11.25m6-2.25h.75a2.25 2.25 0 012.25 2.25v7.5a2.25 2.25 0 01-2.25 2.25h-7.5a2.25 2.25 0 01-2.25-2.25v-.75" /></svg>
+            <h3 data-i18n="feat1Title">Photocopy 2 mặt tốc độ cao</h3>
+            <p data-i18n="feat1Desc">Bộ nạp bản gốc tự động (ADF) đảo mặt thông minh, chia bộ điện tử nhanh chóng cho hợp đồng và hồ sơ dự thầu.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 7.5h-.75A2.25 2.25 0 004.5 9.75v7.5a2.25 2.25 0 002.25 2.25h7.5a2.25 2.25 0 002.25-2.25v-7.5a2.25 2.25 0 00-2.25-2.25h-.75m0-3l-3-3m0 0l-3 3m3-3v11.25m6-2.25h.75a2.25 2.25 0 012.25 2.25v7.5a2.25 2.25 0 01-2.25 2.25h-7.5a2.25 2.25 0 01-2.25-2.25v-.75" /></svg>
             </div>
-            <h3 data-i18n="feat2Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Scan tốc độ cao (Email / Folder)</h3>
-            <p data-i18n="feat2Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Số hóa chứng từ tức thì gửi thẳng tới Email công ty, thư mục nội bộ (SMB/FTP) hoặc USB với định dạng PDF sắc nét.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-cj-redLight text-cj-red flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.098 19.902a3.75 3.75 0 005.304 0l6.401-6.402M6.75 21A3.75 3.75 0 013 17.25V4.125C3 3.504 3.504 3 4.125 3h5.25c.621 0 1.125.504 1.125 1.125v4.072M6.75 21a3.75 3.75 0 003.75-3.75V8.197M6.75 21h13.125c.621 0 1.125-.504 1.125-1.125v-5.25c0-.621-.504-1.125-1.125-1.125h-4.072M10.5 8.197l2.88-2.88c.438-.439 1.15-.439 1.59 0l3.712 3.713c.44.44.44 1.152 0 1.59l-2.879 2.88M6.75 17.25h.008v.008H6.75v-.008z" /></svg>
+            <h3 data-i18n="feat2Title">Scan tốc độ cao (Email / Folder)</h3>
+            <p data-i18n="feat2Desc">Số hóa chứng từ tức thì gửi thẳng tới Email công ty, thư mục nội bộ (SMB/FTP) hoặc USB với định dạng PDF sắc nét.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.098 19.902a3.75 3.75 0 005.304 0l6.401-6.402M6.75 21A3.75 3.75 0 013 17.25V4.125C3 3.504 3.504 3 4.125 3h5.25c.621 0 1.125.504 1.125 1.125v4.072M6.75 21a3.75 3.75 0 003.75-3.75V8.197M6.75 21h13.125c.621 0 1.125-.504 1.125-1.125v-5.25c0-.621-.504-1.125-1.125-1.125h-4.072M10.5 8.197l2.88-2.88c.438-.439 1.15-.439 1.59 0l3.712 3.713c.44.44.44 1.152 0 1.59l-2.879 2.88M6.75 17.25h.008v.008H6.75v-.008z" /></svg>
             </div>
-            <h3 data-i18n="feat3Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">In đen trắng &amp; In màu chuẩn xác</h3>
-            <p data-i18n="feat3Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Văn bản hành chính sắc nét từng chi tiết và bản in màu trung thực cho báo cáo ban giám đốc, catalogue sản phẩm.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5z" /></svg>
+            <h3 data-i18n="feat3Title">In đen trắng &amp; In màu chuẩn xác</h3>
+            <p data-i18n="feat3Desc">Văn bản hành chính sắc nét từng chi tiết và bản in màu trung thực cho báo cáo ban giám đốc, catalogue sản phẩm.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5z" /></svg>
             </div>
-            <h3 data-i18n="feat4Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Fax &amp; Bảo mật mã PIN</h3>
-            <p data-i18n="feat4Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Tích hợp Fax tốc độ cao phục vụ chứng từ xuất nhập khẩu cùng cơ chế xác thực người dùng tránh rò rỉ dữ liệu.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-cj-orangeLight text-cj-orange flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" /></svg>
+            <h3 data-i18n="feat4Title">Fax &amp; Bảo mật mã PIN</h3>
+            <p data-i18n="feat4Desc">Tích hợp Fax tốc độ cao phục vụ chứng từ xuất nhập khẩu cùng cơ chế xác thực người dùng tránh rò rỉ dữ liệu.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" /></svg>
             </div>
-            <h3 data-i18n="feat5Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Linh hoạt khổ giấy A3 &amp; A4</h3>
-            <p data-i18n="feat5Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Đáp ứng trọn vẹn từ bản vẽ kỹ thuật, bảng kế hoạch khổ A3 đến tài liệu văn phòng A4, B4, B5 gọn gàng.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26" /></svg>
+            <h3 data-i18n="feat5Title">Linh hoạt khổ giấy A3 &amp; A4</h3>
+            <p data-i18n="feat5Desc">Đáp ứng trọn vẹn từ bản vẽ kỹ thuật, bảng kế hoạch khổ A3 đến tài liệu văn phòng A4, B4, B5 gọn gàng.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26" /></svg>
             </div>
-            <h3 data-i18n="feat6Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Trọn gói bảo trì &amp; mực chính hãng</h3>
-            <p data-i18n="feat6Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Miễn phí 100% mực in chính hãng, linh kiện hao mòn, bảo dưỡng định kỳ và đổi máy dự phòng khi cần thiết.</p>
-          </div>
+            <h3 data-i18n="feat6Title">Trọn gói bảo trì &amp; mực chính hãng</h3>
+            <p data-i18n="feat6Desc">Miễn phí 100% mực in chính hãng, linh kiện hao mòn, bảo dưỡng định kỳ và đổi máy dự phòng khi cần thiết.</p>
+          </article>
         </div>
-      </div>
-    </section>
-
-    <!-- 5. FEATURED PRODUCTS CATALOG -->
-    <section id="products" class="py-11 lg:py-14 bg-white scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-7 lg:mb-8">
-          <div>
-            <span data-i18n="productsTag" class="inline-block px-3.5 py-1 rounded-full bg-cj-orangeLight text-cj-orange text-xs font-extrabold uppercase tracking-wider mb-2">Danh mục thiết bị chính hãng</span>
-            <h2 data-i18n="productsTitle" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-cj-ink tracking-tight leading-tight">6 Dòng Máy In &amp; Photocopy Tiêu Biểu</h2>
-            <p data-i18n="productsSubtitle" class="mt-1.5 text-sm sm:text-base text-cj-slate max-w-2xl leading-normal">Kết hợp linh hoạt máy photocopy màu A3 chuẩn Hàn Quốc Sindoh và các dòng máy in A4 tốc độ cao từ HP, Canon, Epson.</p>
-          </div>
-
-          <div class="inline-flex flex-wrap items-center gap-1.5 bg-cj-blueLight p-1.5 rounded-2xl border border-cj-blueBorder self-start lg:self-end" role="tablist" aria-label="Filter printers">
-            <button type="button" id="filterBtnAll" onclick="filterProducts('all')" class="filter-pill-btn active px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold cursor-pointer" data-i18n="filterAll">Tất cả (6)</button>
-            <button type="button" id="filterBtnA3" onclick="filterProducts('A3')" class="filter-pill-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-cj-slate hover:text-cj-blue cursor-pointer" data-i18n="filterA3">Khổ A3 (2)</button>
-            <button type="button" id="filterBtnA4" onclick="filterProducts('A4')" class="filter-pill-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-cj-slate hover:text-cj-blue cursor-pointer" data-i18n="filterA4">Khổ A4 (4)</button>
-          </div>
-        </div>
-
-        <div id="productGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5"></div>
       </div>
     </section>
 
     <!-- 6. PRICING PLANS SECTION -->
-    <section id="pricing" class="py-11 lg:py-14 saas-hero-mesh scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-7 lg:mb-8">
-          <span data-i18n="pricingTag" class="inline-block px-3.5 py-1 rounded-full bg-white border border-cj-blueBorder text-cj-blue text-xs font-extrabold uppercase tracking-wider mb-2">Chi phí tối ưu • Không phát sinh ẩn</span>
-          <h2 data-i18n="pricingTitle" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-cj-ink tracking-tight leading-tight">Bảng Giá Gói Thuê Máy In Doanh Nghiệp</h2>
-          <p data-i18n="pricingSubtitle" class="mt-2 text-sm sm:text-base text-cj-slate leading-normal">Tất cả các gói đã bao gồm mực in chính hãng, bảo trì định kỳ, thay linh kiện hao mòn và xuất hóa đơn VAT.</p>
+    <section id="pricing" class="section section--tinted">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span data-i18n="pricingTag" class="eyebrow eyebrow--center">Chi phí tối ưu • Không phát sinh ẩn</span>
+          <h2 data-i18n="pricingTitle" class="section-title">Bảng Giá Gói Thuê Máy In Doanh Nghiệp</h2>
+          <p data-i18n="pricingSubtitle" class="section-subtitle">
+            Tất cả các gói đã bao gồm mực in chính hãng, bảo trì định kỳ, thay linh kiện hao mòn và xuất hóa đơn VAT.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
-          <div class="glass-card rounded-[24px] p-5 sm:p-6 flex flex-col justify-between">
+        <div class="pricing-grid reveal">
+          <!-- Plan 1: Office A4 -->
+          <article class="pricing-card">
             <div>
-              <span data-i18n="plan1Badge" class="inline-block px-3 py-1 rounded-full bg-sky-50 text-sky-700 text-xs font-bold mb-2.5">Văn phòng vừa &amp; nhỏ</span>
-              <h3 data-i18n="plan1Name" class="text-xl sm:text-2xl font-extrabold text-cj-ink leading-tight">Gói Văn phòng A4</h3>
-              <p data-i18n="plan1Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Phù hợp cho văn phòng đại diện và phòng ban cần in màu, scan, copy khổ A4 gọn nhẹ hàng ngày.</p>
-              <div class="my-4 py-3.5 border-y border-slate-200/80">
-                <div class="flex items-baseline gap-1.5">
-                  <span data-i18n="plan1Price" class="text-2xl sm:text-3xl font-extrabold text-cj-blue">800.000đ</span>
-                  <span data-i18n="planPerMonth" class="text-sm font-semibold text-cj-slate">/ tháng</span>
-                </div>
-              </div>
-              <ul class="space-y-2 text-sm text-cj-slate leading-snug">
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-blue shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan1Feat1">Tùy chọn máy A4: <strong>HP 9010, HP 8210, Canon MB2720</strong> hoặc <strong>Epson L8050</strong></span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-blue shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan1Feat2">Miễn phí mực in chính hãng &amp; bảo trì định kỳ trọn gói</span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-blue shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan1Feat3">Miễn phí giao lắp, cài đặt mạng LAN/Wi-Fi &amp; xuất hóa đơn VAT</span></li>
-              </ul>
-            </div>
-            <button type="button" onclick="selectPlanForQuote('plan-a4')" class="mt-5 w-full py-3 px-4 rounded-xl text-sm font-bold btn-cj-outline cursor-pointer" data-i18n="plan1Btn">Chọn Gói Văn phòng A4</button>
-          </div>
+              <span data-i18n="plan1Badge" class="plan-audience">Văn phòng vừa &amp; nhỏ</span>
+              <h3 data-i18n="plan1Name" class="plan-name">Gói Văn phòng A4</h3>
+              <p data-i18n="plan1Desc" class="plan-desc">Phù hợp cho văn phòng đại diện và phòng ban cần in màu, scan, copy khổ A4 gọn nhẹ hàng ngày.</p>
 
-          <div class="glass-card-featured rounded-[24px] p-5 sm:p-6 flex flex-col justify-between relative">
-            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap">
-              <span data-i18n="plan2Popular" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-gradient-to-r from-cj-red to-cj-orange text-white text-xs font-extrabold shadow-md">★ Phổ biến nhất • Chuẩn DN Hàn Quốc</span>
-            </div>
-            <div>
-              <span data-i18n="plan2Badge" class="inline-block px-3 py-1 rounded-full bg-cj-blueLight text-cj-blue text-xs font-bold mb-2.5 mt-1.5">Văn phòng &amp; Phòng ban Hàn Quốc</span>
-              <h3 data-i18n="plan2Name" class="text-xl sm:text-2xl font-extrabold text-cj-ink leading-tight">Gói Doanh nghiệp A3/A4</h3>
-              <p data-i18n="plan2Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Hiệu suất vượt trội với dòng máy photocopy A3 chuẩn Hàn Quốc Sindoh D332 / D422 hoặc combo A3/A4.</p>
-              <div class="my-4 py-3.5 border-y border-blue-200/80">
-                <div class="flex items-baseline gap-1.5">
-                  <span data-i18n="plan2Price" class="text-2xl sm:text-3xl font-extrabold cj-gradient-text">Từ 990.000đ</span>
-                  <span data-i18n="planPerMonth" class="text-sm font-semibold text-cj-slate">/ tháng</span>
-                </div>
+              <div class="plan-price-block">
+                <span data-i18n="plan1Price" class="plan-price">800.000đ</span>
+                <span data-i18n="planPerMonth" class="plan-unit">/ tháng</span>
               </div>
-              <ul class="space-y-2 text-sm text-cj-ink/90 leading-snug">
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-red shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan2Feat1">Trang bị <strong>Sindoh D332 / D422</strong> khổ A3 hoặc combo A3/A4 linh hoạt</span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-red shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan2Feat2">Đầy đủ <strong>Copy, Scan, In màu, In đen trắng &amp; Fax</strong></span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-red shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan2Feat3">Cam kết kỹ thuật tận nơi <strong>SLA 2–4 giờ</strong> tại HN &amp; TP.HCM</span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-red shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan2Feat4">Miễn phí mực chính hãng, đổi máy nhanh &amp; hỗ trợ Hàn – Việt – Anh</span></li>
-              </ul>
-            </div>
-            <button type="button" onclick="selectPlanForQuote('plan-enterprise')" class="mt-5 w-full py-3.5 px-4 rounded-xl text-sm font-bold btn-cj-primary cursor-pointer" data-i18n="plan2Btn">Chọn Gói Doanh nghiệp A3/A4</button>
-          </div>
 
-          <div class="glass-card rounded-[24px] p-5 sm:p-6 flex flex-col justify-between">
-            <div>
-              <span data-i18n="plan3Badge" class="inline-block px-3 py-1 rounded-full bg-cj-orangeLight text-cj-orange text-xs font-bold mb-2.5">Nhà máy KCN &amp; Chuỗi chi nhánh</span>
-              <h3 data-i18n="plan3Name" class="text-xl sm:text-2xl font-extrabold text-cj-ink leading-tight">Gói Tập đoàn &amp; Nhà máy</h3>
-              <p data-i18n="plan3Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Hệ thống nhiều máy đồng bộ cho trụ sở lớn, nhà máy sản xuất và khu công nghiệp với định mức linh hoạt.</p>
-              <div class="my-4 py-3.5 border-y border-slate-200/80">
-                <div class="flex items-baseline gap-1.5">
-                  <span data-i18n="plan3Price" class="text-2xl sm:text-3xl font-extrabold text-cj-blue">Liên hệ báo giá</span>
-                </div>
-              </div>
-              <ul class="space-y-2 text-sm text-cj-slate leading-snug">
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-orange shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan3Feat1">Triển khai đồng bộ đội máy A3 (Sindoh) &amp; A4 (HP, Canon, Epson)</span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-orange shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan3Feat2">Kỹ thuật viên chuyên trách, ưu tiên SLA &amp; vật tư dự phòng tại chỗ</span></li>
-                <li class="flex items-start gap-2"><svg class="w-4 h-4 text-cj-orange shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="plan3Feat3">Tùy chỉnh định mức in theo phòng ban &amp; chiết khấu theo số lượng máy</span></li>
+              <ul class="plan-features">
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan1Feat1">Tùy chọn máy A4: <strong>HP 9010, HP 8210, Canon MB2720</strong> hoặc <strong>Epson L8050</strong></span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan1Feat2">Miễn phí mực in chính hãng &amp; bảo trì định kỳ trọn gói</span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan1Feat3">Miễn phí giao lắp, cài đặt mạng LAN/Wi-Fi &amp; xuất hóa đơn VAT</span>
+                </li>
               </ul>
             </div>
-            <button type="button" onclick="selectPlanForQuote('plan-corporate')" class="mt-5 w-full py-3 px-4 rounded-xl text-sm font-bold btn-cj-outline cursor-pointer" data-i18n="plan3Btn">Nhận báo giá theo dự án</button>
+
+            <button type="button" onclick="selectPlanForQuote('plan-a4')" class="btn btn--secondary btn--full" data-i18n="plan1Btn">Chọn Gói Văn phòng A4</button>
+          </article>
+
+          <!-- Plan 2: Featured Executive Navy -->
+          <article class="pricing-card pricing-card--featured">
+            <span data-i18n="plan2Popular" class="plan-popular-badge">★ Phổ biến nhất • Chuẩn DN Hàn Quốc</span>
+            <div>
+              <span data-i18n="plan2Badge" class="plan-audience">Văn phòng &amp; Phòng ban Hàn Quốc</span>
+              <h3 data-i18n="plan2Name" class="plan-name">Gói Doanh nghiệp A3/A4</h3>
+              <p data-i18n="plan2Desc" class="plan-desc">Hiệu suất vượt trội với dòng máy photocopy A3 chuẩn Hàn Quốc Sindoh D332 / D422 hoặc combo A3/A4.</p>
+
+              <div class="plan-price-block">
+                <span data-i18n="plan2Price" class="plan-price">Từ 990.000đ</span>
+                <span data-i18n="planPerMonth" class="plan-unit">/ tháng</span>
+              </div>
+
+              <ul class="plan-features">
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan2Feat1">Trang bị <strong>Sindoh D332 / D422</strong> khổ A3 hoặc combo A3/A4 linh hoạt</span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan2Feat2">Đầy đủ <strong>Copy, Scan, In màu, In đen trắng &amp; Fax</strong></span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan2Feat3">Cam kết kỹ thuật tận nơi <strong>SLA 2–4 giờ</strong> tại HN &amp; TP.HCM</span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan2Feat4">Miễn phí mực chính hãng, đổi máy nhanh &amp; hỗ trợ Hàn – Việt – Anh</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPlanForQuote('plan-enterprise')" class="btn btn--light btn--full" data-i18n="plan2Btn">Chọn Gói Doanh nghiệp A3/A4</button>
+          </article>
+
+          <!-- Plan 3: Corporate & Factory -->
+          <article class="pricing-card">
+            <div>
+              <span data-i18n="plan3Badge" class="plan-audience">Nhà máy KCN &amp; Chuỗi chi nhánh</span>
+              <h3 data-i18n="plan3Name" class="plan-name">Gói Tập đoàn &amp; Nhà máy</h3>
+              <p data-i18n="plan3Desc" class="plan-desc">Hệ thống nhiều máy đồng bộ cho trụ sở lớn, nhà máy sản xuất và khu công nghiệp với định mức linh hoạt.</p>
+
+              <div class="plan-price-block">
+                <span data-i18n="plan3Price" class="plan-price">Liên hệ báo giá</span>
+              </div>
+
+              <ul class="plan-features">
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan3Feat1">Triển khai đồng bộ đội máy A3 (Sindoh) &amp; A4 (HP, Canon, Epson)</span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan3Feat2">Kỹ thuật viên chuyên trách, ưu tiên SLA &amp; vật tư dự phòng tại chỗ</span>
+                </li>
+                <li>
+                  <svg class="plan-check" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42L8.5 12.086l6.79-6.796a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span data-i18n="plan3Feat3">Tùy chỉnh định mức in theo phòng ban &amp; chiết khấu theo số lượng máy</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPlanForQuote('plan-corporate')" class="btn btn--secondary btn--full" data-i18n="plan3Btn">Nhận báo giá theo dự án</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 4-STEP DEPLOYMENT PROCESS -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span data-i18n="processTag" class="eyebrow eyebrow--center">Quy trình triển khai</span>
+          <h2 data-i18n="processTitle" class="section-title">4 Bước Thuê Máy Nhanh Chóng &amp; Minh Bạch</h2>
+          <p data-i18n="processSubtitle" class="section-subtitle">
+            Bàn giao, cài đặt mạng hoàn chỉnh và sẵn sàng vận hành trong vòng 24 giờ tại Hà Nội và TP. Hồ Chí Minh.
+          </p>
+        </div>
+
+        <div class="process-grid reveal">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <h3 data-i18n="step1Title">Khảo sát &amp; Tư vấn</h3>
+            <p data-i18n="step1Desc">Đánh giá sản lượng in hàng tháng, nhu cầu khổ A3/A4 và tư vấn dòng máy tối ưu nhất cho văn phòng.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <h3 data-i18n="step2Title">Báo giá &amp; Hợp đồng chuẩn</h3>
+            <p data-i18n="step2Desc">Gửi báo giá trọn gói minh bạch, điều khoản SLA rõ ràng và hợp đồng song ngữ chuẩn doanh nghiệp FDI.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <h3 data-i18n="step3Title">Lắp đặt trong 24h</h3>
+            <p data-i18n="step3Desc">Miễn phí vận chuyển, kết nối mạng LAN/Wi-Fi, thiết lập Scan thư mục và hướng dẫn sử dụng tận nơi.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <h3 data-i18n="step4Title">Bảo trì &amp; Mực in trọn gói</h3>
+            <p data-i18n="step4Desc">Chủ động cấp mực chính hãng, bảo trì định kỳ, hỗ trợ SLA 2–4 giờ và xuất hóa đơn VAT đúng hạn.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. 4-STEP PROCESS & BENEFITS SECTION -->
-    <section id="process" class="py-11 lg:py-14 bg-white scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-7 lg:mb-8">
-          <span data-i18n="processTag" class="inline-block px-3.5 py-1 rounded-full bg-cj-blueLight text-cj-blue text-xs font-extrabold uppercase tracking-wider mb-2">Quy trình triển khai</span>
-          <h2 data-i18n="processTitle" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-cj-ink tracking-tight leading-tight">4 Bước Thuê Máy Nhanh Chóng &amp; Minh Bạch</h2>
-          <p data-i18n="processSubtitle" class="mt-2 text-sm sm:text-base text-cj-slate leading-normal">Bàn giao, cài đặt mạng hoàn chỉnh và sẵn sàng vận hành trong vòng 24 giờ tại Hà Nội và TP. Hồ Chí Minh.</p>
+    <!-- 8. CLIENT TESTIMONIALS -->
+    <section id="testimonials" class="section section--tinted">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span data-i18n="reviewsTag" class="eyebrow eyebrow--center">Khách hàng tiêu biểu</span>
+          <h2 data-i18n="reviewsTitle" class="section-title">Được Tin Dùng Bởi Doanh Nghiệp Hàn Quốc</h2>
+          <p data-i18n="reviewsSubtitle" class="section-subtitle">
+            Phản hồi thực tế từ các trưởng phòng hành chính và quản lý nhà máy tại Hà Nội, Bắc Ninh và TP. Hồ Chí Minh.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-cj-blue text-white font-extrabold text-sm flex items-center justify-center shadow-sm mb-3.5">01</div>
-            <h3 data-i18n="step1Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Khảo sát &amp; Tư vấn</h3>
-            <p data-i18n="step1Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Đánh giá sản lượng in hàng tháng, nhu cầu khổ A3/A4 và tư vấn dòng máy tối ưu nhất cho văn phòng.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-cj-red text-white font-extrabold text-sm flex items-center justify-center shadow-sm mb-3.5">02</div>
-            <h3 data-i18n="step2Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Báo giá &amp; Hợp đồng chuẩn</h3>
-            <p data-i18n="step2Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Gửi báo giá trọn gói minh bạch, điều khoản SLA rõ ràng và hợp đồng song ngữ chuẩn doanh nghiệp FDI.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-cj-orange text-white font-extrabold text-sm flex items-center justify-center shadow-sm mb-3.5">03</div>
-            <h3 data-i18n="step3Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Lắp đặt trong 24h</h3>
-            <p data-i18n="step3Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Miễn phí vận chuyển, kết nối mạng LAN/Wi-Fi, thiết lập Scan thư mục và hướng dẫn sử dụng tận nơi.</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cj-blue to-cj-orange text-white font-extrabold text-sm flex items-center justify-center shadow-sm mb-3.5">04</div>
-            <h3 data-i18n="step4Title" class="text-base sm:text-lg font-extrabold text-cj-ink leading-snug">Bảo trì &amp; Mực in trọn gói</h3>
-            <p data-i18n="step4Desc" class="text-sm text-cj-slate mt-1.5 leading-snug">Chủ động cấp mực chính hãng, bảo trì định kỳ, hỗ trợ SLA 2–4 giờ và xuất hóa đơn VAT đúng hạn.</p>
-          </div>
+        <div class="reviews-grid reveal">
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p data-i18n="rev1Text" class="review-quote">
+                "Văn phòng chúng tôi tại Cầu Giấy (Hà Nội) thuê hệ thống <strong>Sindoh D422</strong> từ SG SAFETY VINA. Là công ty thuộc Tập đoàn CJ nên quy trình rất chuyên nghiệp, kỹ thuật viên hỗ trợ tận nơi chỉ sau 2 giờ."
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar">KJ</div>
+              <div>
+                <p data-i18n="rev1Author" class="review-name">Ông Kim Jin-ho</p>
+                <p data-i18n="rev1Role" class="review-role">Trưởng phòng Hành chính • Công ty IT Hàn Quốc (Cầu Giấy, HN)</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p data-i18n="rev2Text" class="review-quote">
+                "Chi nhánh ở Quận 7 (TP.HCM) sử dụng combo <strong>Sindoh D332</strong> và <strong>Epson L8050</strong>. Chi phí cố định rõ ràng, mực in miễn phí hoàn toàn và chứng từ VAT song ngữ luôn đúng hạn."
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar">LM</div>
+              <div>
+                <p data-i18n="rev2Author" class="review-name">Bà Lee Min-ji</p>
+                <p data-i18n="rev2Role" class="review-role">Quản lý Nhân sự &amp; Hành chính • Tập đoàn Thương mại (Quận 7, TP.HCM)</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p data-i18n="rev3Text" class="review-quote">
+                "Nhà máy chúng tôi tại Bắc Ninh và chi nhánh KCN VSIP đều chuẩn hóa đội máy <strong>HP 9010</strong> và <strong>Canon MB2720</strong> của SG SAFETY VINA. Vận hành ổn định và hỗ trợ tiếng Hàn rất thuận tiện."
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar">PS</div>
+              <div>
+                <p data-i18n="rev3Author" class="review-name">Ông Park Sung-min</p>
+                <p data-i18n="rev3Role" class="review-role">Giám đốc Vận hành • Nhà máy Linh kiện Điện tử (Bắc Ninh &amp; VSIP)</p>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 8. CLIENT TESTIMONIALS SECTION -->
-    <section id="testimonials" class="py-11 lg:py-14 saas-alt-mesh scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-7 lg:mb-8">
-          <span data-i18n="reviewsTag" class="inline-block px-3.5 py-1 rounded-full bg-white border border-cj-blueBorder text-cj-blue text-xs font-extrabold uppercase tracking-wider mb-2">Khách hàng tiêu biểu</span>
-          <h2 data-i18n="reviewsTitle" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-cj-ink tracking-tight leading-tight">Được Tin Dùng Bởi Doanh Nghiệp Hàn Quốc</h2>
-          <p data-i18n="reviewsSubtitle" class="mt-2 text-sm sm:text-base text-cj-slate leading-normal">Phản hồi thực tế từ các trưởng phòng hành chính và quản lý nhà máy tại Hà Nội, Bắc Ninh và TP. Hồ Chí Minh.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-5">
-          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+    <!-- 9. DIRECT CONSULTATION & QUICK QUOTE CONFIGURATOR -->
+    <section id="quote-form" class="section">
+      <div class="container">
+        <div class="quote-shell reveal">
+          <div class="quote-grid">
             <div>
-              <div class="flex items-center gap-1 text-cj-orange text-sm mb-2.5" aria-label="5 out of 5 stars">★★★★★</div>
-              <p data-i18n="rev1Text" class="text-sm text-cj-slate leading-snug">"Văn phòng chúng tôi tại Cầu Giấy (Hà Nội) thuê hệ thống <strong>Sindoh D422</strong> từ SG SAFETY VINA. Là công ty thuộc Tập đoàn CJ nên quy trình rất chuyên nghiệp, kỹ thuật viên hỗ trợ tận nơi chỉ sau 2 giờ."</p>
-            </div>
-            <div class="flex items-center gap-2.5 mt-4 pt-3.5 border-t border-slate-200/80">
-              <div class="w-9 h-9 rounded-full bg-cj-blue text-white font-extrabold text-xs flex items-center justify-center shrink-0">KJ</div>
-              <div>
-                <p data-i18n="rev1Author" class="text-sm font-extrabold text-cj-ink leading-tight">Ông Kim Jin-ho</p>
-                <p data-i18n="rev1Role" class="text-xs text-cj-slate mt-0.5 leading-snug">Trưởng phòng Hành chính • Công ty IT Hàn Quốc (Cầu Giấy, HN)</p>
-              </div>
-            </div>
-          </div>
+              <span data-i18n="formTag" class="eyebrow">Phản hồi trong 15 phút</span>
+              <h2 data-i18n="formTitle" class="section-title">Liên Hệ Tư Vấn &amp; Nhận Báo Giá Trực Tiếp</h2>
+              <p data-i18n="formSubtitle" class="section-subtitle">
+                Kết nối ngay với đội ngũ chuyên viên <strong>SG SAFETY VINA (Trực thuộc Tập đoàn CJ)</strong> qua Zalo hoặc Hotline để nhận báo giá trọn gói và lịch lắp đặt trong 24 giờ.
+              </p>
 
-          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-cj-orange text-sm mb-2.5" aria-label="5 out of 5 stars">★★★★★</div>
-              <p data-i18n="rev2Text" class="text-sm text-cj-slate leading-snug">"Chi nhánh ở Quận 7 (TP.HCM) sử dụng combo <strong>Sindoh D332</strong> và <strong>Epson L8050</strong>. Chi phí cố định rõ ràng, mực in miễn phí hoàn toàn và chứng từ VAT song ngữ luôn đúng hạn."</p>
-            </div>
-            <div class="flex items-center gap-2.5 mt-4 pt-3.5 border-t border-slate-200/80">
-              <div class="w-9 h-9 rounded-full bg-cj-red text-white font-extrabold text-xs flex items-center justify-center shrink-0">LM</div>
-              <div>
-                <p data-i18n="rev2Author" class="text-sm font-extrabold text-cj-ink leading-tight">Bà Lee Min-ji</p>
-                <p data-i18n="rev2Role" class="text-xs text-cj-slate mt-0.5 leading-snug">Quản lý Nhân sự &amp; Hành chính • Tập đoàn Thương mại (Quận 7, TP.HCM)</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-cj-orange text-sm mb-2.5" aria-label="5 out of 5 stars">★★★★★</div>
-              <p data-i18n="rev3Text" class="text-sm text-cj-slate leading-snug">"Nhà máy chúng tôi tại Bắc Ninh và chi nhánh KCN VSIP đều chuẩn hóa đội máy <strong>HP 9010</strong> và <strong>Canon MB2720</strong> của SG SAFETY VINA. Vận hành ổn định và hỗ trợ tiếng Hàn rất thuận tiện."</p>
-            </div>
-            <div class="flex items-center gap-2.5 mt-4 pt-3.5 border-t border-slate-200/80">
-              <div class="w-9 h-9 rounded-full bg-cj-orange text-white font-extrabold text-xs flex items-center justify-center shrink-0">PS</div>
-              <div>
-                <p data-i18n="rev3Author" class="text-sm font-extrabold text-cj-ink leading-tight">Ông Park Sung-min</p>
-                <p data-i18n="rev3Role" class="text-xs text-cj-slate mt-0.5 leading-snug">Giám đốc Vận hành • Nhà máy Linh kiện Điện tử (Bắc Ninh &amp; VSIP)</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. DIRECT CONSULTATION & INSTANT QUOTE SECTION (FULL DESKTOP WIDTH) -->
-    <section id="quote-form" class="py-11 lg:py-14 bg-white scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="w-full glass-card-featured rounded-3xl p-6 sm:p-8 lg:p-9">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
-            <!-- Left Side: Official Office Addresses & Direct Channels -->
-            <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
-              <div class="space-y-2.5">
-                <span data-i18n="formTag" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cj-redLight text-cj-red text-xs font-extrabold">Phản hồi trong 15 phút</span>
-                <h2 data-i18n="formTitle" class="text-2xl sm:text-3xl font-extrabold text-cj-ink leading-tight">Liên Hệ Tư Vấn &amp; Nhận Báo Giá Trực Tiếp</h2>
-                <p data-i18n="formSubtitle" class="text-sm text-cj-slate leading-normal">Kết nối ngay với đội ngũ chuyên viên <strong>SG SAFETY VINA (Trực thuộc Tập đoàn CJ)</strong> qua Zalo hoặc Hotline để nhận báo giá trọn gói và lịch lắp đặt trong 24 giờ.</p>
-              </div>
-
-              <!-- Official Office Addresses -->
-              <div class="space-y-2.5">
-                <div class="rounded-2xl bg-white/95 border border-cj-blueBorder p-3.5 flex items-start gap-3">
-                  <div class="w-9 h-9 rounded-xl bg-cj-blueLight text-cj-blue flex items-center justify-center shrink-0 mt-0.5">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+              <div class="office-list">
+                <div class="office-item">
+                  <div class="office-icon">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
                   </div>
                   <div>
-                    <p data-i18n="addrHnTitle" class="text-xs font-extrabold uppercase tracking-wider text-cj-blue">Hà Nội và Miền Bắc</p>
-                    <p data-i18n="addrHnDetail" class="text-xs sm:text-sm font-semibold text-cj-ink mt-0.5 leading-snug">Toà nhà Icon4, 243A Đê La Thành, Phường Láng, Hà Nội</p>
+                    <p data-i18n="addrHnTitle" class="office-title">Hà Nội và Miền Bắc</p>
+                    <p data-i18n="addrHnDetail" class="office-addr">Toà nhà Icon4, 243A Đê La Thành, Phường Láng, Hà Nội</p>
                   </div>
                 </div>
 
-                <div class="rounded-2xl bg-white/95 border border-orange-100 p-3.5 flex items-start gap-3">
-                  <div class="w-9 h-9 rounded-xl bg-cj-orangeLight text-cj-orange flex items-center justify-center shrink-0 mt-0.5">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                <div class="office-item">
+                  <div class="office-icon">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
                   </div>
                   <div>
-                    <p data-i18n="addrHcmTitle" class="text-xs font-extrabold uppercase tracking-wider text-cj-orange">TP Hồ Chí Minh và Miền Nam</p>
-                    <p data-i18n="addrHcmDetail" class="text-xs sm:text-sm font-semibold text-cj-ink mt-0.5 leading-snug">Toà nhà CJ, 2Bis-4-6 Lê Thánh Tôn, Phường Sài Gòn, TP Hồ Chí Minh</p>
+                    <p data-i18n="addrHcmTitle" class="office-title">TP Hồ Chí Minh và Miền Nam</p>
+                    <p data-i18n="addrHcmDetail" class="office-addr">Toà nhà CJ, 2Bis-4-6 Lê Thánh Tôn, Phường Sài Gòn, TP Hồ Chí Minh</p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- Right Side: Full-Width Quick Configuration Selector & Direct Zalo / Hotline Actions -->
-            <div class="lg:col-span-7 flex">
-              <div class="w-full rounded-2xl bg-white/95 border border-cj-blueBorder p-5 sm:p-6 shadow-sm flex flex-col justify-between space-y-3.5">
-                <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-slate-100">
-                  <h3 data-i18n="configPanelTitle" class="text-base sm:text-lg font-extrabold text-cj-ink">Chọn nhanh cấu hình cần tư vấn</h3>
-                  <span class="px-2.5 py-0.5 rounded-full bg-cj-blueLight text-cj-blue text-[11px] font-bold whitespace-nowrap">Zalo / Hotline</span>
-                </div>
+            <div class="config-panel">
+              <div class="config-panel-head">
+                <h3 data-i18n="configPanelTitle">Chọn nhanh cấu hình cần tư vấn</h3>
+                <span class="config-tag">Zalo / Hotline</span>
+              </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                  <div>
-                    <label for="officeLocation" data-i18n="labelLocation" class="block text-xs font-bold text-cj-ink mb-1">Khu vực văn phòng</label>
-                    <select id="officeLocation" name="officeLocation" onchange="updateConfigurationPreview()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-cj-ink focus:outline-none focus:ring-2 focus:ring-cj-blue focus:border-transparent">
-                      <option value="Hà Nội và Miền Bắc" data-i18n="optHanoi">Hà Nội và Miền Bắc</option>
-                      <option value="TP Hồ Chí Minh và Miền Nam" data-i18n="optHcmc">TP Hồ Chí Minh và Miền Nam</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label for="rentalPlan" data-i18n="labelPlan" class="block text-xs font-bold text-cj-ink mb-1">Gói thuê quan tâm</label>
-                    <select id="rentalPlan" name="rentalPlan" onchange="updateConfigurationPreview()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-cj-ink focus:outline-none focus:ring-2 focus:ring-cj-blue focus:border-transparent">
-                      <option value="plan-enterprise" data-i18n="optEnterprise">Gói Doanh nghiệp A3/A4 (Từ 990.000đ/tháng)</option>
-                      <option value="plan-a4" data-i18n="optA4">Gói Văn phòng A4 (800.000đ/tháng)</option>
-                      <option value="plan-corporate" data-i18n="optCorporate">Gói Tập đoàn &amp; Nhà máy (Liên hệ báo giá)</option>
-                    </select>
-                  </div>
-                </div>
-
+              <div class="form-row-2">
                 <div>
-                  <label for="preferredModel" data-i18n="labelModel" class="block text-xs font-bold text-cj-ink mb-1">Dòng máy quan tâm</label>
-                  <select id="preferredModel" name="preferredModel" onchange="updateConfigurationPreview()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-cj-ink focus:outline-none focus:ring-2 focus:ring-cj-blue focus:border-transparent">
-                    <option value="Tư vấn dòng máy phù hợp nhất" data-i18n="optModelConsult">Nhờ chuyên viên tư vấn dòng máy phù hợp nhất</option>
-                    <option value="Sindoh D422 (A3 Color MFP)">Sindoh D422 (A3 Color MFP)</option>
-                    <option value="Sindoh D332 (A3 Color MFP)">Sindoh D332 (A3 Color MFP)</option>
-                    <option value="HP OfficeJet Pro 9010 (A4 All-in-One)">HP OfficeJet Pro 9010 (A4 All-in-One)</option>
-                    <option value="HP OfficeJet Pro 8210 (A4 Color Printer)">HP OfficeJet Pro 8210 (A4 Color Printer)</option>
-                    <option value="Canon MAXIFY MB2720 (A4 Color MFP)">Canon MAXIFY MB2720 (A4 Color MFP)</option>
-                    <option value="Epson EcoTank L8050 (A4 6-Color EcoTank)">Epson EcoTank L8050 (A4 6-Color EcoTank)</option>
+                  <label for="officeLocation" data-i18n="labelLocation" class="field-label">Khu vực văn phòng</label>
+                  <select id="officeLocation" name="officeLocation" class="field-select" onchange="updateConfigurationPreview()">
+                    <option value="Hà Nội và Miền Bắc" data-i18n="optHanoi">Hà Nội và Miền Bắc</option>
+                    <option value="TP Hồ Chí Minh và Miền Nam" data-i18n="optHcmc">TP Hồ Chí Minh và Miền Nam</option>
                   </select>
                 </div>
+                <div>
+                  <label for="rentalPlan" data-i18n="labelPlan" class="field-label">Gói thuê quan tâm</label>
+                  <select id="rentalPlan" name="rentalPlan" class="field-select" onchange="updateConfigurationPreview()">
+                    <option value="plan-enterprise" data-i18n="optEnterprise">Gói Doanh nghiệp A3/A4 (Từ 990.000đ/tháng)</option>
+                    <option value="plan-a4" data-i18n="optA4">Gói Văn phòng A4 (800.000đ/tháng)</option>
+                    <option value="plan-corporate" data-i18n="optCorporate">Gói Tập đoàn &amp; Nhà máy (Liên hệ báo giá)</option>
+                  </select>
+                </div>
+              </div>
 
-                <!-- Live Configuration Preview Box -->
-                <div class="rounded-xl bg-cj-blueLight/70 border border-cj-blueBorder p-3.5 text-xs text-cj-slate">
-                  <p class="font-bold text-cj-blue mb-0.5" data-i18n="configPreviewLabel">Nội dung cấu hình đã chọn:</p>
-                  <p id="configPreviewText" class="text-cj-ink font-medium leading-snug"></p>
+              <div>
+                <label for="preferredModel" data-i18n="labelModel" class="field-label">Dòng máy quan tâm</label>
+                <select id="preferredModel" name="preferredModel" class="field-select" onchange="updateConfigurationPreview()">
+                  <option value="Tư vấn dòng máy phù hợp nhất" data-i18n="optModelConsult">Nhờ chuyên viên tư vấn dòng máy phù hợp nhất</option>
+                  <option value="Sindoh D422 (A3 Color MFP)">Sindoh D422 (A3 Color MFP)</option>
+                  <option value="Sindoh D332 (A3 Color MFP)">Sindoh D332 (A3 Color MFP)</option>
+                  <option value="HP OfficeJet Pro 9010 (A4 All-in-One)">HP OfficeJet Pro 9010 (A4 All-in-One)</option>
+                  <option value="HP OfficeJet Pro 8210 (A4 Color Printer)">HP OfficeJet Pro 8210 (A4 Color Printer)</option>
+                  <option value="Canon MAXIFY MB2720 (A4 Color MFP)">Canon MAXIFY MB2720 (A4 Color MFP)</option>
+                  <option value="Epson EcoTank L8050 (A4 6-Color EcoTank)">Epson EcoTank L8050 (A4 6-Color EcoTank)</option>
+                </select>
+              </div>
+
+              <div class="config-preview">
+                <div class="config-preview-thumb">
+                  <img id="configPreviewImg" src="assets/products/sindoh-d422.png" alt="Selected printer preview">
+                </div>
+                <div>
+                  <p class="config-preview-lbl" data-i18n="configPreviewLabel">Nội dung cấu hình đã chọn:</p>
+                  <p id="configPreviewText" class="config-preview-val"></p>
+                </div>
+              </div>
+
+              <div class="config-actions">
+                <div class="config-cta-pair">
+                  <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" class="btn btn--zalo btn--full">
+                    <span class="zalo-chip">Zalo</span>
+                    <span data-i18n="zaloPanelBtn">Zalo: 0971 838 858</span>
+                  </a>
+                  <a href="tel:0971838858" class="btn btn--primary btn--full">
+                    <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+                    <span data-i18n="hotlineBtn">Hotline: 0971 838 858</span>
+                  </a>
                 </div>
 
-                <!-- Single-Line Horizontal Action Buttons: Zalo + Hotline -->
-                <div class="space-y-2.5">
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl text-xs sm:text-sm font-extrabold btn-zalo inline-flex items-center justify-center gap-2 whitespace-nowrap">
-                      <span class="px-1.5 py-0.5 rounded bg-white text-[#0068FF] text-[10px] font-black leading-none shrink-0">Zalo</span>
-                      <span data-i18n="zaloPanelBtn">Zalo: 0971 838 858</span>
-                    </a>
-
-                    <a href="tel:0971838858" class="py-3 px-4 rounded-xl text-xs sm:text-sm font-extrabold btn-cj-primary inline-flex items-center justify-center gap-2 whitespace-nowrap">
-                      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
-                      <span data-i18n="hotlineBtn">Hotline: 0971 838 858</span>
-                    </a>
-                  </div>
-
-                  <!-- Copy Configuration Helper Button -->
-                  <button type="button" id="copyConfigBtn" onclick="copySelectedConfig()" class="w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold btn-cj-outline cursor-pointer inline-flex items-center justify-center gap-2">
-                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" /></svg>
-                    <span id="copyConfigBtnText" data-i18n="copyConfigBtn">Sao chép nội dung cấu hình đã chọn</span>
-                  </button>
-                  <p id="copyFeedbackToast" class="hidden text-center text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl py-1.5 px-3"></p>
-                </div>
+                <button type="button" id="copyConfigBtn" onclick="copySelectedConfig()" class="btn btn--secondary btn--full btn--sm">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" /></svg>
+                  <span id="copyConfigBtnText" data-i18n="copyConfigBtn">Sao chép nội dung cấu hình đã chọn</span>
+                </button>
+                <p id="copyFeedbackToast" class="copy-toast" role="status" aria-live="polite"></p>
               </div>
             </div>
           </div>
@@ -876,97 +651,97 @@
   </main>
 
   <!-- 10. CORPORATE FOOTER -->
-  <footer class="bg-cj-ink text-slate-300 pt-11 pb-7">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7 pb-8 border-b border-slate-800">
-        <div class="space-y-3">
-          <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-cj-blue text-white font-extrabold text-sm flex items-center justify-center shrink-0">
-              SG
-            </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="brand-mark">SG</div>
             <div>
-              <span class="text-base font-extrabold text-white tracking-tight block leading-none">SG SAFETY VINA</span>
-              <span data-i18n="brandSubtitle" class="text-[11px] font-semibold text-cj-orange block mt-1">Trực thuộc Tập đoàn CJ</span>
+              <span class="footer-brand-name">SG SAFETY VINA</span>
+              <span data-i18n="brandSubtitle" class="footer-brand-sub">Trực thuộc Tập đoàn CJ</span>
             </div>
           </div>
-          <p data-i18n="footerDesc" class="text-sm text-slate-400 leading-snug">CÔNG TY SG SAFETY VINA (trực thuộc Tập đoàn CJ) — Giải pháp cho thuê máy in &amp; máy photocopy A3/A4 chuyên nghiệp dành cho doanh nghiệp Hàn Quốc và FDI tại Việt Nam.</p>
+          <p data-i18n="footerDesc" class="footer-desc">
+            CÔNG TY SG SAFETY VINA (trực thuộc Tập đoàn CJ) — Giải pháp cho thuê máy in &amp; máy photocopy A3/A4 chuyên nghiệp dành cho doanh nghiệp Hàn Quốc và FDI tại Việt Nam.
+          </p>
         </div>
 
         <div>
-          <h4 data-i18n="footerCoverageTitle" class="text-xs font-extrabold uppercase tracking-wider text-white mb-3">Địa chỉ văn phòng</h4>
-          <ul class="space-y-2.5 text-sm text-slate-400 leading-snug">
-            <li><strong data-i18n="footerHnTitle" class="text-white block">Hà Nội và Miền Bắc:</strong><span data-i18n="footerHnDesc">Toà nhà Icon4, 243A Đê La Thành, Phường Láng, Hà Nội</span></li>
-            <li><strong data-i18n="footerHcmcTitle" class="text-white block">TP Hồ Chí Minh và Miền Nam:</strong><span data-i18n="footerHcmcDesc">Toà nhà CJ, 2Bis-4-6 Lê Thánh Tôn, Phường Sài Gòn, TP Hồ Chí Minh</span></li>
+          <h4 data-i18n="footerCoverageTitle" class="footer-heading">Địa chỉ văn phòng</h4>
+          <ul class="footer-list">
+            <li>
+              <strong data-i18n="footerHnTitle">Hà Nội và Miền Bắc:</strong>
+              <span data-i18n="footerHnDesc">Toà nhà Icon4, 243A Đê La Thành, Phường Láng, Hà Nội</span>
+            </li>
+            <li>
+              <strong data-i18n="footerHcmcTitle">TP Hồ Chí Minh và Miền Nam:</strong>
+              <span data-i18n="footerHcmcDesc">Toà nhà CJ, 2Bis-4-6 Lê Thánh Tôn, Phường Sài Gòn, TP Hồ Chí Minh</span>
+            </li>
           </ul>
         </div>
 
         <div>
-          <h4 data-i18n="footerLinksTitle" class="text-xs font-extrabold uppercase tracking-wider text-white mb-3">Liên kết nhanh</h4>
-          <ul class="space-y-2 text-sm">
-            <li><a href="#about" data-i18n="navAbout" class="hover:text-cj-orange transition-colors">Giới thiệu</a></li>
-            <li><a href="#features" data-i18n="navFeatures" class="hover:text-cj-orange transition-colors">Tính năng</a></li>
-            <li><a href="#products" data-i18n="navProducts" class="hover:text-cj-orange transition-colors">Sản phẩm</a></li>
-            <li><a href="#pricing" data-i18n="navPricing" class="hover:text-cj-orange transition-colors">Bảng giá</a></li>
-            <li><a href="#process" data-i18n="navProcess" class="hover:text-cj-orange transition-colors">Quy trình</a></li>
-            <li><a href="#quote-form" data-i18n="navContact" class="hover:text-cj-orange transition-colors">Liên hệ</a></li>
+          <h4 data-i18n="footerLinksTitle" class="footer-heading">Liên kết nhanh</h4>
+          <ul class="footer-list">
+            <li><a href="#products" data-i18n="navProducts">Sản phẩm</a></li>
+            <li><a href="#about" data-i18n="navAbout">Giới thiệu</a></li>
+            <li><a href="#features" data-i18n="navFeatures">Tính năng</a></li>
+            <li><a href="#pricing" data-i18n="navPricing">Bảng giá</a></li>
+            <li><a href="#process" data-i18n="navProcess">Quy trình</a></li>
+            <li><a href="#quote-form" data-i18n="navContact">Liên hệ</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 data-i18n="footerContactTitle" class="text-xs font-extrabold uppercase tracking-wider text-white mb-3">Thông tin liên hệ</h4>
-          <ul class="space-y-2.5 text-sm text-slate-400">
-            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#0068FF] shrink-0"></span><span>Zalo: <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" class="text-white font-bold hover:text-cj-orange transition-colors">0971 838 858</a></span></li>
-            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-cj-red shrink-0"></span><span>Hotline: <a href="tel:0971838858" class="text-white font-bold hover:text-cj-orange transition-colors">0971 838 858</a></span></li>
-            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-cj-orange shrink-0"></span><span data-i18n="footerHours">Giờ làm việc: 08:00 – 18:00 (T2 – T7)</span></li>
+          <h4 data-i18n="footerContactTitle" class="footer-heading">Thông tin liên hệ</h4>
+          <ul class="footer-list">
+            <li class="footer-contact-row">
+              <span class="contact-dot contact-dot--zalo"></span>
+              <span>Zalo: <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" style="color: #fff; font-weight: 700;">0971 838 858</a></span>
+            </li>
+            <li class="footer-contact-row">
+              <span class="contact-dot contact-dot--hotline"></span>
+              <span>Hotline: <a href="tel:0971838858" style="color: #fff; font-weight: 700;">0971 838 858</a></span>
+            </li>
+            <li class="footer-contact-row">
+              <span class="contact-dot contact-dot--hours"></span>
+              <span data-i18n="footerHours">Giờ làm việc: 08:00 – 18:00 (T2 – T7)</span>
+            </li>
           </ul>
         </div>
       </div>
 
-      <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="footer-bottom">
         <p data-i18n="footerCopy">© 2026 CÔNG TY SG SAFETY VINA (Trực thuộc Tập đoàn CJ). Bảo lưu mọi quyền.</p>
         <p data-i18n="footerSub">Managed Print Solutions • Hà Nội &amp; TP. Hồ Chí Minh.</p>
       </div>
     </div>
   </footer>
 
-  <!-- FLOATING ZALO BUTTON -->
-  <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" aria-label="Chat Zalo 0971 838 858" class="fixed bottom-5 right-5 z-50 group flex items-center gap-2.5">
-    <span class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white/95 backdrop-blur-md border border-cj-blueBorder shadow-lg text-xs font-extrabold text-[#0052CC] group-hover:scale-105 transition-transform">
-      <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-      <span data-i18n="zaloFloatingLabel">Zalo: 0971 838 858</span>
-    </span>
-    <span class="relative flex h-14 w-14 items-center justify-center">
-      <span class="zalo-pulse-ring absolute inline-flex h-full w-full rounded-full bg-[#0068FF]"></span>
-      <span class="relative inline-flex h-14 w-14 rounded-full bg-[#0068FF] border-2 border-white shadow-2xl items-center justify-center group-hover:scale-110 transition-transform">
-        <span class="text-white font-black text-base tracking-tight leading-none select-none">Zalo</span>
-      </span>
+  <!-- FLOATING ZALO ACTION -->
+  <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" aria-label="Chat Zalo 0971 838 858" class="floating-zalo">
+    <span class="floating-zalo-circle">Zalo</span>
+    <span class="floating-zalo-text">
+      <span data-i18n="zaloFloatingLabel" class="floating-zalo-label">Zalo: 0971 838 858</span>
+      <span data-i18n="zaloFloatingSub" class="floating-zalo-sub">Phản hồi trong 15 phút</span>
     </span>
   </a>
 
   <!-- PRODUCT SPECIFICATIONS MODAL -->
-  <div id="specsModal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="specsModalTitle">
-    <div class="relative w-full max-w-2xl rounded-[26px] bg-white border border-slate-200 shadow-2xl p-6 sm:p-8 max-h-[90vh] overflow-y-auto">
-      <button type="button" onclick="closeSpecsModal()" aria-label="Close specifications modal" class="absolute top-5 right-5 p-2 rounded-xl bg-slate-100 text-cj-ink hover:bg-cj-blueLight hover:text-cj-blue transition-colors cursor-pointer">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+  <div id="specsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="specsModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" onclick="closeSpecsModal()" aria-label="Close specifications modal">
+        <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
       </button>
       <div id="specsModalBody"></div>
     </div>
   </div>
 
-  <!-- EMBEDDED JAVASCRIPT -->
+  <!-- INTERACTIVE APPLICATION SCRIPT -->
   <script>
-    // =========================================================================
-    // EXACT 6 GOOGLE DRIVE UPLOADED PRODUCT IMAGES (200px x 280px CUTOUTS)
-    // =========================================================================
-    const PRODUCT_GOOGLE_DRIVE_IDS = {
-      'sindoh-d422': '1jS-u0yUrh9DyT8ubwKhWYTPo8Jy5fJS2',
-      'sindoh-d332': '1Xa-SODZFXvrWtNHFjEGiIGlDdsAi20vI',
-      'hp-9010': '1uEcbefrOeh615-6ixQ_CRsguL8Yp34mG',
-      'hp-8210': '1B1TTYf4cJnU9sUBBuJcyTACagjSpc_V5',
-      'canon-mb2720': '1tmah5tS99YjGdIk7K-FoTZdohwPMevfc',
-      'epson-l8050': '146cOL9Dnpoq2RfUVpra0_fXLTiBL7pZC'
-    };
-
     const OFFICIAL_SPEC_URLS = {
       'sindoh-d422': 'https://www.sindoh.com/support/download/d422',
       'sindoh-d332': 'https://www.sindoh.com/en/business/printing-solution/printers/multifunction-printers/d332',
@@ -975,29 +750,6 @@
       'canon-mb2720': 'https://www.usa.canon.com/shop/p/maxify-mb2720',
       'epson-l8050': 'https://www.epson.com.vn/Gia-%C4%91%C3%ACnh/M%C3%A1y-in/Gia-%C4%91%C3%ACnh/Epson-EcoTank-L8050-Ink-Tank-Printer/p/C11CK37501'
     };
-
-    function getDrivePrimaryUrl(driveId) {
-      return `https://drive.google.com/thumbnail?id=${driveId}&sz=w1000`;
-    }
-
-    // Multi-stage Google Drive fallback handler (no crossorigin attribute so Drive images load seamlessly)
-    function handleDriveImageError(imgEl) {
-      const stage = imgEl.getAttribute('data-error-stage') || '0';
-      const driveId = imgEl.getAttribute('data-drive-id') || '';
-      const modelName = imgEl.getAttribute('data-model') || 'Printer';
-
-      if (stage === '0' && driveId) {
-        imgEl.setAttribute('data-error-stage', '1');
-        imgEl.src = `https://lh3.googleusercontent.com/d/${driveId}=w1000`;
-      } else if (stage === '1' && driveId) {
-        imgEl.setAttribute('data-error-stage', '2');
-        imgEl.src = `https://drive.google.com/uc?export=view&id=${driveId}`;
-      } else {
-        imgEl.onerror = null;
-        imgEl.setAttribute('data-error-stage', '3');
-        imgEl.src = `https://placehold.co/200x280/FFFFFF/005BAC?text=${encodeURIComponent(modelName)}`;
-      }
-    }
 
     const translations = {
       vi: {
@@ -1010,37 +762,26 @@
         navProcess: 'Quy trình',
         navContact: 'Liên hệ',
         heroBadge: 'Chuẩn Tập đoàn CJ • Hà Nội & TP. Hồ Chí Minh',
-        heroHeadline: 'Cho thuê máy in văn phòng <span class="cj-gradient-text">A3 &amp; A4 trọn gói</span> cho doanh nghiệp Hàn Quốc',
+        heroHeadline: 'Cho thuê máy in văn phòng <span class="hero-title-accent">A3 &amp; A4 trọn gói</span> cho doanh nghiệp Hàn Quốc',
         heroSubheadline: 'Đầy đủ chức năng <strong>Photocopy, Scan, In đen trắng, In màu và Fax</strong>. Đầu tư ban đầu 0 VNĐ, mực in chính hãng miễn phí và cam kết kỹ thuật tận nơi trong 2–4 giờ tại Hà Nội &amp; TP.HCM.',
         heroCtaPrimary: 'Tư vấn qua Zalo & Hotline',
         heroCtaSecondary: 'Xem danh mục sản phẩm',
         heroTrust1Val: '2–4 Giờ',
-        heroTrust1Lbl: 'Cam kết SLA',
+        heroTrust1Lbl: 'Cam kết SLA tận nơi',
         heroTrust2Val: '0 VNĐ',
-        heroTrust2Lbl: 'Chi phí đầu tư',
+        heroTrust2Lbl: 'Chi phí đầu tư ban đầu',
         heroTrust3Val: '100%',
-        heroTrust3Lbl: 'Mực & bảo trì',
+        heroTrust3Lbl: 'Mực chính hãng & bảo trì',
         heroTrust4Val: 'HN & HCM',
-        heroTrust4Lbl: 'Phục vụ nhanh',
-        heroCardTag: 'Managed Print Service • CJ Group',
-        heroCardTitle: 'Chỉ Số Vận Hành Doanh Nghiệp',
-        heroCardStatus: 'Sẵn sàng',
-        metric1Label: 'Gói Văn phòng A4',
-        metric1Val: '800.000đ<span class="text-xs font-semibold text-cj-slate">/tháng</span>',
-        metric1Sub: 'HP, Canon, Epson chính hãng',
-        metric2Label: 'Gói Doanh nghiệp A3/A4',
-        metric2Val: 'Từ 990.000đ<span class="text-xs font-semibold text-cj-slate">/tháng</span>',
-        metric2Sub: 'Sindoh D332 / D422 chuẩn Hàn',
-        metric3Label: 'Độ ổn định thiết bị',
-        metric3Sub: 'Đổi máy tương đương khi lỗi lặp',
-        metric4Label: 'Hỗ trợ đa ngôn ngữ',
-        metric4Sub: 'Hợp đồng & hóa đơn VAT chuẩn',
-        oemStripLabel: 'Đối tác phần cứng:',
+        heroTrust4Lbl: 'Lắp đặt nhanh 24 giờ',
+        heroPriceSuffix: '/ tháng • Trọn gói mực',
+        oemStripLabel: 'Thiết bị chính hãng từ các đối tác toàn cầu',
         aboutTag: 'Về chúng tôi • CJ Group Member',
         aboutTitle: 'CÔNG TY SG SAFETY VINA (Trực thuộc Tập đoàn CJ)',
         aboutDesc1: 'Là thành viên chính thức của <strong>Tập đoàn CJ (Hàn Quốc)</strong>, <strong>SG SAFETY VINA</strong> chuyên cung cấp giải pháp cho thuê máy in, máy photocopy và quản lý thiết bị văn phòng chuyên nghiệp cho các tập đoàn Hàn Quốc, nhà máy và văn phòng FDI tại Hà Nội và TP. Hồ Chí Minh.',
         aboutDesc2: 'Kế thừa tiêu chuẩn quản trị khắt khe của Tập đoàn CJ, chúng tôi đảm bảo hệ thống in ấn vận hành ổn định liên tục, bảo mật tài liệu và minh bạch chi phí mỗi tháng.',
         aboutStat1: 'Doanh nghiệp Hàn Quốc & FDI',
+        aboutStatUptime: 'Độ ổn định thiết bị Uptime',
         aboutStat2: 'Hỗ trợ kỹ thuật & cấp mực',
         pillar1Title: 'Quản trị chuẩn Tập đoàn CJ',
         pillar1Desc: 'Thiết bị kiểm định chặt chẽ, tuân thủ tiêu chuẩn bảo mật tài liệu và chất lượng dịch vụ đồng bộ của Tập đoàn CJ.',
@@ -1146,6 +887,7 @@
         zaloPanelBtn: 'Zalo: 0971 838 858',
         hotlineBtn: 'Hotline: 0971 838 858',
         zaloFloatingLabel: 'Zalo: 0971 838 858',
+        zaloFloatingSub: 'Phản hồi trong 15 phút',
         labelLocation: 'Khu vực văn phòng',
         optHanoi: 'Hà Nội và Miền Bắc',
         optHcmc: 'TP Hồ Chí Minh và Miền Nam',
@@ -1181,37 +923,26 @@
         navProcess: 'Process',
         navContact: 'Contact',
         heroBadge: 'CJ Group Standard • Hanoi & Ho Chi Minh City',
-        heroHeadline: 'All-in-One <span class="cj-gradient-text">A3 &amp; A4 Printer Rental</span> for Korean Enterprises',
+        heroHeadline: 'All-in-One <span class="hero-title-accent">A3 &amp; A4 Printer Rental</span> for Korean Enterprises',
         heroSubheadline: 'Complete <strong>Photocopy, Scan, B&amp;W Print, Color Print, and Fax</strong> capabilities. 0 VND upfront CAPEX, free genuine toner, and 2–4 hour onsite technical SLA in Hanoi &amp; HCMC.',
         heroCtaPrimary: 'Consult via Zalo & Hotline',
         heroCtaSecondary: 'Browse Products',
         heroTrust1Val: '2–4 Hours',
-        heroTrust1Lbl: 'Onsite SLA',
+        heroTrust1Lbl: 'Onsite technical SLA',
         heroTrust2Val: '0 VND',
         heroTrust2Lbl: 'Upfront CAPEX',
         heroTrust3Val: '100%',
-        heroTrust3Lbl: 'Toner & Service',
+        heroTrust3Lbl: 'Genuine toner & service',
         heroTrust4Val: 'HN & HCMC',
-        heroTrust4Lbl: 'Fast Dispatch',
-        heroCardTag: 'Managed Print Service • CJ Group',
-        heroCardTitle: 'Enterprise Fleet Performance',
-        heroCardStatus: 'Ready',
-        metric1Label: 'Office A4 Plan',
-        metric1Val: '800,000 VND<span class="text-xs font-semibold text-cj-slate">/mo</span>',
-        metric1Sub: 'Genuine HP, Canon & Epson',
-        metric2Label: 'Business A3/A4 Plan',
-        metric2Val: 'From 990,000 VND<span class="text-xs font-semibold text-cj-slate">/mo</span>',
-        metric2Sub: 'Korean-standard Sindoh D332 / D422',
-        metric3Label: 'Fleet Reliability',
-        metric3Sub: 'Instant swap on recurring faults',
-        metric4Label: 'Multilingual Support',
-        metric4Sub: 'Bilingual contracts & VAT invoices',
-        oemStripLabel: 'Hardware Partners:',
+        heroTrust4Lbl: '24h rapid installation',
+        heroPriceSuffix: '/ month • All-inclusive toner',
+        oemStripLabel: 'Authorized hardware from global OEM partners',
         aboutTag: 'About Us • CJ Group Member',
         aboutTitle: 'SG SAFETY VINA CO., LTD (Member of CJ Group)',
         aboutDesc1: 'As an official member of <strong>CJ Group (South Korea)</strong>, <strong>SG SAFETY VINA</strong> delivers enterprise printer leasing and managed office print solutions for Korean corporations, industrial plants, and FDI offices across Hanoi and Ho Chi Minh City.',
         aboutDesc2: 'Backed by CJ Group’s strict operational governance, we guarantee uninterrupted printing uptime, document security, and predictable monthly OPEX.',
         aboutStat1: 'Korean & FDI Clients',
+        aboutStatUptime: 'Fleet Reliability Uptime',
         aboutStat2: 'Support & Toner Supply',
         pillar1Title: 'CJ Group Governance',
         pillar1Desc: 'Rigorous hardware QA, corporate document security standards, and consistent CJ Group service quality.',
@@ -1317,6 +1048,7 @@
         zaloPanelBtn: 'Zalo: 0971 838 858',
         hotlineBtn: 'Hotline: 0971 838 858',
         zaloFloatingLabel: 'Zalo: 0971 838 858',
+        zaloFloatingSub: '15-minute response',
         labelLocation: 'Office Region',
         optHanoi: 'Hanoi & Northern Region',
         optHcmc: 'Ho Chi Minh City & Southern Region',
@@ -1348,14 +1080,29 @@
       {
         id: 'sindoh-d422',
         model: 'Sindoh D422',
+        shortName: 'Sindoh D422',
         brand: 'SINDOH',
         format: 'A3',
+        chassis: 'tower',
+        image: 'assets/products/sindoh-d422.png',
         recommendedPlan: 'plan-enterprise',
         selectValue: 'Sindoh D422 (A3 Color MFP)',
-        driveId: PRODUCT_GOOGLE_DRIVE_IDS['sindoh-d422'],
         officialPageUrl: OFFICIAL_SPEC_URLS['sindoh-d422'],
+        heroTag: 'A3 COLOR MFP',
+        heroPriceVi: 'Từ 990.000đ',
+        heroPriceEn: 'From 990,000 VND',
+        heroHighlightVi: '36 trang/phút • Copy, In màu, Scan mạng, Fax',
+        heroHighlightEn: '36 ppm • Copy, Color Print, Network Scan, Fax',
         badgeVi: 'Flagship Hàn Quốc • A3 Màu',
         badgeEn: 'Korean Flagship • A3 Color',
+        miniSpecsVi: [
+          { label: 'Tốc độ', value: '36 trang/phút' },
+          { label: 'Độ phân giải', value: '1200 × 1200 dpi' }
+        ],
+        miniSpecsEn: [
+          { label: 'Speed', value: '36 ppm Duplex' },
+          { label: 'Resolution', value: '1200 × 1200 dpi' }
+        ],
         tagsVi: ['Copy', 'In màu & Đen trắng', 'Scan mạng', 'Fax'],
         tagsEn: ['Copy', 'Color & B&W Print', 'Network Scan', 'Fax'],
         summaryVi: 'Máy photocopy màu đa chức năng khổ A3/A4 công suất cao chuẩn doanh nghiệp Hàn Quốc, màn hình cảm ứng mượt mà và bảo mật mã PIN.',
@@ -1380,14 +1127,29 @@
       {
         id: 'sindoh-d332',
         model: 'Sindoh D332',
+        shortName: 'Sindoh D332',
         brand: 'SINDOH',
         format: 'A3',
+        chassis: 'tower',
+        image: 'assets/products/sindoh-d332.png',
         recommendedPlan: 'plan-enterprise',
         selectValue: 'Sindoh D332 (A3 Color MFP)',
-        driveId: PRODUCT_GOOGLE_DRIVE_IDS['sindoh-d332'],
         officialPageUrl: OFFICIAL_SPEC_URLS['sindoh-d332'],
+        heroTag: 'A3 COLOR MFP',
+        heroPriceVi: 'Từ 990.000đ',
+        heroPriceEn: 'From 990,000 VND',
+        heroHighlightVi: '28 trang/phút • 2–4 khay giấy lớn, bảo mật PIN',
+        heroHighlightEn: '28 ppm • Multi-tray capacity, PIN security',
         badgeVi: 'A3 Màu nhỏ gọn • Văn phòng',
         badgeEn: 'Compact A3 Color • Office',
+        miniSpecsVi: [
+          { label: 'Tốc độ', value: '28 trang/phút' },
+          { label: 'Bảo mật', value: 'Màn hình 7" + PIN' }
+        ],
+        miniSpecsEn: [
+          { label: 'Speed', value: '28 ppm (A4)' },
+          { label: 'Security', value: '7" Touch + PIN' }
+        ],
         tagsVi: ['Copy', 'In màu & Đen trắng', 'Scan', 'Fax'],
         tagsEn: ['Copy', 'Color & B&W Print', 'Scan', 'Fax'],
         summaryVi: 'Máy photocopy màu đa năng khổ A3 thiết kế gọn gàng cho văn phòng hiện đại, tốc độ 28 trang/phút, đầy đủ Copy, Scan, In và Fax.',
@@ -1412,14 +1174,29 @@
       {
         id: 'hp-9010',
         model: 'HP OfficeJet Pro 9010',
+        shortName: 'HP 9010',
         brand: 'HP',
         format: 'A4',
+        chassis: 'desktop',
+        image: 'assets/products/hp-9010.png',
         recommendedPlan: 'plan-a4',
         selectValue: 'HP OfficeJet Pro 9010 (A4 All-in-One)',
-        driveId: PRODUCT_GOOGLE_DRIVE_IDS['hp-9010'],
         officialPageUrl: OFFICIAL_SPEC_URLS['hp-9010'],
+        heroTag: 'A4 ALL-IN-ONE',
+        heroPriceVi: '800.000đ',
+        heroPriceEn: '800,000 VND',
+        heroHighlightVi: '22 trang/phút • Scan 2 mặt tự động, Wi-Fi & LAN',
+        heroHighlightEn: '22 ppm • Single-pass 2-sided Scan, Wi-Fi & LAN',
         badgeVi: 'Đa năng thông minh • A4',
         badgeEn: 'Smart All-in-One • A4',
+        miniSpecsVi: [
+          { label: 'Tốc độ in', value: '22 / 18 trang/phút' },
+          { label: 'Scan tự động', value: 'Đảo mặt 2 chiều' }
+        ],
+        miniSpecsEn: [
+          { label: 'Print Speed', value: '22 / 18 ppm' },
+          { label: 'Auto Scan', value: '2-Sided Duplex' }
+        ],
         tagsVi: ['In màu', 'Copy', 'Scan 2 mặt', 'Fax'],
         tagsEn: ['Color Print', 'Copy', '2-Sided Scan', 'Fax'],
         summaryVi: 'Máy in màu đa năng A4 All-in-One tích hợp In, Copy, Scan 2 mặt tự động và Fax, hỗ trợ HP Smart Tasks tối ưu quy trình văn phòng.',
@@ -1444,14 +1221,29 @@
       {
         id: 'hp-8210',
         model: 'HP OfficeJet Pro 8210',
+        shortName: 'HP 8210',
         brand: 'HP',
         format: 'A4',
+        chassis: 'desktop',
+        image: 'assets/products/hp-8210.png',
         recommendedPlan: 'plan-a4',
         selectValue: 'HP OfficeJet Pro 8210 (A4 Color Printer)',
-        driveId: PRODUCT_GOOGLE_DRIVE_IDS['hp-8210'],
         officialPageUrl: OFFICIAL_SPEC_URLS['hp-8210'],
+        heroTag: 'A4 COLOR PRINTER',
+        heroPriceVi: '800.000đ',
+        heroPriceEn: '800,000 VND',
+        heroHighlightVi: '22 trang/phút • In đảo mặt tự động, LAN / Wi-Fi',
+        heroHighlightEn: '22 ppm • Auto Duplex, Gigabit LAN & Wi-Fi',
         badgeVi: 'In màu tốc độ cao • A4',
         badgeEn: 'High-Speed Business • A4',
+        miniSpecsVi: [
+          { label: 'Tốc độ in', value: '22 / 18 trang/phút' },
+          { label: 'Đảo mặt', value: 'Tự động (Duplex)' }
+        ],
+        miniSpecsEn: [
+          { label: 'Print Speed', value: '22 / 18 ppm' },
+          { label: 'Duplexing', value: 'Auto 2-Sided' }
+        ],
         tagsVi: ['In màu tốc độ cao', 'In 2 mặt', 'LAN / Wi-Fi'],
         tagsEn: ['High-Speed Print', 'Auto Duplex', 'LAN / Wi-Fi'],
         summaryVi: 'Máy in màu doanh nghiệp khổ A4 chuyên dụng tốc độ cao, in đảo mặt tự động và kết nối mạng ổn định cho nhóm kinh doanh.',
@@ -1476,14 +1268,29 @@
       {
         id: 'canon-mb2720',
         model: 'Canon MAXIFY MB2720',
+        shortName: 'Canon MB2720',
         brand: 'CANON',
         format: 'A4',
+        chassis: 'desktop',
+        image: 'assets/products/canon-mb2720.png',
         recommendedPlan: 'plan-a4',
         selectValue: 'Canon MAXIFY MB2720 (A4 Color MFP)',
-        driveId: PRODUCT_GOOGLE_DRIVE_IDS['canon-mb2720'],
         officialPageUrl: OFFICIAL_SPEC_URLS['canon-mb2720'],
+        heroTag: 'A4 WORKGROUP MFP',
+        heroPriceVi: '800.000đ',
+        heroPriceEn: '800,000 VND',
+        heroHighlightVi: '24 ipm • 2 khay giấy tổng sức chứa 500 tờ',
+        heroHighlightEn: '24 ipm • Dual 500-sheet front paper cassettes',
         badgeVi: 'Nhóm làm việc • 500 tờ',
         badgeEn: 'Workgroup • 500-Sheet',
+        miniSpecsVi: [
+          { label: 'Khay giấy', value: '2 khay • 500 tờ' },
+          { label: 'Tốc độ in', value: '24 / 15.5 ipm' }
+        ],
+        miniSpecsEn: [
+          { label: 'Paper Trays', value: 'Dual • 500 Sheets' },
+          { label: 'Print Speed', value: '24 / 15.5 ipm' }
+        ],
         tagsVi: ['In màu', 'Copy', 'Scan', 'Fax', 'Khay kép 500 tờ'],
         tagsEn: ['Color Print', 'Copy', 'Scan', 'Fax', '500-Sheet Trays'],
         summaryVi: 'Máy in màu đa chức năng khổ A4 trang bị 2 khay giấy tổng 500 tờ bền bỉ, tối ưu cho phòng kế toán và nhóm in chứng từ liên tục.',
@@ -1508,14 +1315,29 @@
       {
         id: 'epson-l8050',
         model: 'Epson EcoTank L8050',
+        shortName: 'Epson L8050',
         brand: 'EPSON',
         format: 'A4',
+        chassis: 'desktop',
+        image: 'assets/products/epson-l8050.png',
         recommendedPlan: 'plan-a4',
         selectValue: 'Epson EcoTank L8050 (A4 6-Color EcoTank)',
-        driveId: PRODUCT_GOOGLE_DRIVE_IDS['epson-l8050'],
         officialPageUrl: OFFICIAL_SPEC_URLS['epson-l8050'],
+        heroTag: 'A4 6-COLOR PHOTO',
+        heroPriceVi: '800.000đ',
+        heroPriceEn: '800,000 VND',
+        heroHighlightVi: '6 màu mực EcoTank • Độ phân giải 5760 × 1440 dpi',
+        heroHighlightEn: '6-Color EcoTank • Ultra-sharp 5760 × 1440 dpi',
         badgeVi: '6 màu đồ họa & ảnh • A4',
         badgeEn: '6-Color Photo & Doc • A4',
+        miniSpecsVi: [
+          { label: 'Hệ thống mực', value: '6 màu EcoTank' },
+          { label: 'Độ phân giải', value: '5760 × 1440 dpi' }
+        ],
+        miniSpecsEn: [
+          { label: 'Ink System', value: '6-Color EcoTank' },
+          { label: 'Resolution', value: '5760 × 1440 dpi' }
+        ],
         tagsVi: ['6 màu sắc nét', '5760 dpi', 'Wi-Fi', 'EcoTank'],
         tagsEn: ['6-Color Ink', '5760 dpi', 'Wi-Fi', 'EcoTank'],
         summaryVi: 'Máy in màu 6 màu EcoTank chuyên đồ họa và tài liệu hình ảnh độ phân giải cao, lý tưởng cho hồ sơ năng lực, brochure và ảnh mẫu.',
@@ -1539,9 +1361,79 @@
       }
     ];
 
+    const HERO_FEATURED_IDS = ['sindoh-d422', 'sindoh-d332', 'hp-9010', 'epson-l8050'];
+
     let currentLang = 'vi';
     let currentFilter = 'all';
+    let activeHeroId = 'sindoh-d422';
     let activeModalProductId = null;
+
+    function renderHeroSwitcher() {
+      const wrap = document.getElementById('heroSwitcher');
+      if (!wrap) return;
+
+      wrap.innerHTML = HERO_FEATURED_IDS.map((id) => {
+        const p = productsData.find((item) => item.id === id);
+        if (!p) return '';
+        const isActive = id === activeHeroId;
+        return `
+          <button
+            type="button"
+            role="tab"
+            aria-selected="${isActive}"
+            onclick="selectHeroProduct('${p.id}')"
+            class="hero-switch-btn ${isActive ? 'is-active' : ''}"
+          >
+            <img src="${p.image}" alt="${p.model}" class="hero-switch-thumb" loading="eager">
+            <span class="hero-switch-name">${p.shortName}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function updateHeroStage(animate) {
+      const product = productsData.find((p) => p.id === activeHeroId) || productsData[0];
+      const imgEl = document.getElementById('heroProductImg');
+      const badgeEl = document.getElementById('heroStageBadge');
+      const formatEl = document.getElementById('heroStageFormat');
+      const nameEl = document.getElementById('heroModelName');
+      const highlightEl = document.getElementById('heroModelHighlight');
+      const priceEl = document.getElementById('heroModelPrice');
+
+      if (!imgEl || !product) return;
+
+      const applyContent = () => {
+        imgEl.src = product.image;
+        imgEl.alt = `${product.model} — ${currentLang === 'vi' ? product.badgeVi : product.badgeEn}`;
+        imgEl.classList.toggle('is-desktop-unit', product.chassis === 'desktop');
+        badgeEl.textContent = currentLang === 'vi' ? product.badgeVi : product.badgeEn;
+        formatEl.textContent = product.heroTag;
+        nameEl.textContent = product.model;
+        highlightEl.textContent = currentLang === 'vi' ? product.heroHighlightVi : product.heroHighlightEn;
+        priceEl.textContent = currentLang === 'vi' ? product.heroPriceVi : product.heroPriceEn;
+      };
+
+      if (animate) {
+        imgEl.classList.add('is-swapping');
+        setTimeout(() => {
+          applyContent();
+          imgEl.classList.remove('is-swapping');
+        }, 150);
+      } else {
+        applyContent();
+      }
+    }
+
+    function selectHeroProduct(productId) {
+      if (productId === activeHeroId) return;
+      activeHeroId = productId;
+      renderHeroSwitcher();
+      updateHeroStage(true);
+    }
+
+    function openHeroActiveSpecs() {
+      openSpecsModal(activeHeroId);
+    }
 
     function renderProducts() {
       const grid = document.getElementById('productGrid');
@@ -1556,28 +1448,47 @@
         const badgeText = currentLang === 'vi' ? product.badgeVi : product.badgeEn;
         const summaryText = currentLang === 'vi' ? product.summaryVi : product.summaryEn;
         const tags = currentLang === 'vi' ? product.tagsVi : product.tagsEn;
-        const formatChip = product.format === 'A3' ? 'bg-cj-blue text-white' : 'bg-cj-orange text-white';
-        const primaryImgUrl = getDrivePrimaryUrl(product.driveId);
+        const miniSpecs = currentLang === 'vi' ? product.miniSpecsVi : product.miniSpecsEn;
+        const formatClass = product.format === 'A3' ? 'format-pill--a3' : 'format-pill--a4';
+        const cutoutClass = product.chassis === 'tower' ? 'product-cutout--tower' : 'product-cutout--desktop';
 
         return `
-          <article class="glass-card rounded-[22px] p-5 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="px-2.5 py-0.5 rounded-full ${formatChip} text-xs font-extrabold tracking-wide shadow-sm">${product.format}</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-cj-blueLight border border-cj-blueBorder text-cj-slate text-xs font-bold">${badgeText}</span>
+          <article class="product-card">
+            <button type="button" class="product-stage" onclick="openSpecsModal('${product.id}')" aria-label="${product.model} - ${t.btnSpecs}">
+              <div class="product-stage-meta">
+                <span class="format-pill ${formatClass}">${product.format}</span>
+                <span class="brand-chip">${product.brand}</span>
               </div>
-              <button type="button" onclick="openSpecsModal('${product.id}')" aria-label="${product.model} - ${t.btnSpecs}" class="product-cutout-stage mb-3.5 relative group cursor-pointer focus:outline-none">
-                <img src="${primaryImgUrl}" data-drive-id="${product.driveId}" data-model="${product.model}" data-error-stage="0" alt="${product.model} - ${badgeText}" width="200" height="280" loading="lazy" onerror="handleDriveImageError(this)" class="product-cutout-img">
-              </button>
-              <h3 class="text-lg sm:text-xl font-extrabold text-cj-ink leading-tight">${product.model}</h3>
-              <p class="text-sm text-cj-slate mt-1.5 leading-snug">${summaryText}</p>
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                ${tags.map((tag) => `<span class="px-2 py-0.5 rounded-md bg-slate-100 text-cj-slate text-xs font-semibold">${tag}</span>`).join('')}
+              <img
+                src="${product.image}"
+                alt="${product.model} - ${badgeText}"
+                loading="lazy"
+                class="product-cutout ${cutoutClass}"
+              >
+            </button>
+
+            <div class="product-body">
+              <span class="product-eyebrow">${badgeText}</span>
+              <h3 class="product-name">${product.model}</h3>
+              <p class="product-summary">${summaryText}</p>
+
+              <div class="product-specs-mini">
+                ${miniSpecs.map((s) => `
+                  <div>
+                    <p class="spec-mini-lbl">${s.label}</p>
+                    <p class="spec-mini-val">${s.value}</p>
+                  </div>
+                `).join('')}
               </div>
-            </div>
-            <div class="mt-4 pt-3.5 border-t border-slate-200/70 grid grid-cols-2 gap-2">
-              <button type="button" onclick="openSpecsModal('${product.id}')" class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold btn-cj-outline cursor-pointer flex items-center justify-center gap-1.5"><span>${t.btnSpecs}</span></button>
-              <button type="button" onclick="selectModelForQuote('${product.selectValue}', '${product.recommendedPlan}')" class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold btn-cj-primary cursor-pointer flex items-center justify-center"><span>${t.btnSelectModel}</span></button>
+
+              <div class="product-tags">
+                ${tags.map((tag) => `<span class="product-tag">${tag}</span>`).join('')}
+              </div>
+
+              <div class="product-actions">
+                <button type="button" onclick="openSpecsModal('${product.id}')" class="btn btn--secondary btn--sm">${t.btnSpecs}</button>
+                <button type="button" onclick="selectModelForQuote('${product.selectValue}', '${product.recommendedPlan}')" class="btn btn--primary btn--sm">${t.btnSelectModel}</button>
+              </div>
             </div>
           </article>
         `;
@@ -1593,10 +1504,7 @@
       };
 
       Object.keys(btnMap).forEach((key) => {
-        const btn = btnMap[key];
-        const isActive = key === category;
-        btn.classList.toggle('active', isActive);
-        btn.classList.toggle('text-cj-slate', !isActive);
+        btnMap[key].classList.toggle('active', key === category);
       });
 
       renderProducts();
@@ -1610,45 +1518,56 @@
       const badgeText = currentLang === 'vi' ? product.badgeVi : product.badgeEn;
       const summaryText = currentLang === 'vi' ? product.summaryVi : product.summaryEn;
       const specs = currentLang === 'vi' ? product.specsVi : product.specsEn;
-      const primaryImgUrl = getDrivePrimaryUrl(product.driveId);
+      const formatClass = product.format === 'A3' ? 'format-pill--a3' : 'format-pill--a4';
 
       document.getElementById('specsModalBody').innerHTML = `
-        <div class="space-y-5 pb-6 border-b border-slate-200">
-          <div class="product-cutout-stage relative">
-            <img src="${primaryImgUrl}" data-drive-id="${product.driveId}" data-model="${product.model}" data-error-stage="0" alt="${product.model} - ${badgeText}" width="200" height="280" onerror="handleDriveImageError(this)" class="product-cutout-img">
-            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-cj-blue text-white text-xs font-extrabold shadow">${product.format}</span>
+        <div class="modal-top">
+          <div class="modal-stage">
+            <span class="format-pill ${formatClass}">${product.format}</span>
+            <img src="${product.image}" alt="${product.model} - ${badgeText}">
           </div>
           <div>
-            <div class="inline-flex flex-wrap items-center gap-2 mb-1.5">
-              <span class="px-2.5 py-0.5 rounded-md bg-cj-blueLight text-cj-blue text-xs font-extrabold">${product.brand}</span>
-              <span class="text-xs font-bold text-cj-orange">${badgeText}</span>
-              <a href="${product.officialPageUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-cj-blue hover:underline inline-flex items-center gap-1 ml-1">
-                <span>${t.officialSpecLink} ↗</span>
+            <div class="modal-badges">
+              <span class="modal-brand-tag">${product.brand}</span>
+              <span class="modal-badge-text">${badgeText}</span>
+              <a href="${product.officialPageUrl}" target="_blank" rel="noopener noreferrer" class="modal-official-link">
+                ${t.officialSpecLink} ↗
               </a>
             </div>
-            <h3 id="specsModalTitle" class="text-2xl font-extrabold text-cj-ink">${product.model}</h3>
-            <p class="text-sm text-cj-slate mt-1.5 leading-relaxed">${summaryText}</p>
+            <h3 id="specsModalTitle" class="modal-title">${product.model}</h3>
+            <p class="modal-summary">${summaryText}</p>
           </div>
         </div>
-        <div class="mt-5">
-          <h4 class="text-xs font-extrabold uppercase tracking-wider text-cj-blue mb-3">${t.modalSpecsHeading}</h4>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            ${specs.map((spec) => `<div class="p-3 rounded-xl bg-cj-blueLight/50 border border-cj-blueBorder"><p class="text-[11px] font-bold uppercase text-cj-slate/75">${spec.label}</p><p class="text-xs sm:text-sm font-bold text-cj-ink mt-0.5">${spec.value}</p></div>`).join('')}
-          </div>
+
+        <h4 class="modal-specs-title">${t.modalSpecsHeading}</h4>
+        <div class="modal-specs-grid">
+          ${specs.map((spec) => `
+            <div class="modal-spec-box">
+              <p class="modal-spec-label">${spec.label}</p>
+              <p class="modal-spec-val">${spec.value}</p>
+            </div>
+          `).join('')}
         </div>
-        <div class="mt-5 p-4 rounded-2xl bg-cj-blueLight/70 border border-cj-blueBorder">
-          <h4 class="text-xs font-extrabold uppercase tracking-wider text-cj-blue mb-2">${t.modalIncludedHeading}</h4>
-          <ul class="space-y-1.5 text-xs sm:text-sm text-cj-ink">
-            ${t.modalIncludedList.map((item) => `<li class="flex items-start gap-2"><span class="text-cj-red font-extrabold">✓</span><span>${item}</span></li>`).join('')}
+
+        <div class="modal-benefits">
+          <h4>${t.modalIncludedHeading}</h4>
+          <ul>
+            ${t.modalIncludedList.map((item) => `
+              <li>
+                <span class="modal-benefits-check">✓</span>
+                <span>${item}</span>
+              </li>
+            `).join('')}
           </ul>
         </div>
-        <div class="mt-6 flex flex-col sm:flex-row gap-3">
-          <button type="button" onclick="closeSpecsModal(); selectModelForQuote('${product.selectValue}', '${product.recommendedPlan}');" class="flex-1 py-3.5 px-6 rounded-2xl text-sm font-bold btn-cj-primary cursor-pointer flex items-center justify-center gap-2">
+
+        <div class="modal-footer-actions">
+          <button type="button" onclick="closeSpecsModal(); selectModelForQuote('${product.selectValue}', '${product.recommendedPlan}');" class="btn btn--primary">
             <span>${t.modalSelectBtn}</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
           </button>
-          <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" class="py-3.5 px-5 rounded-2xl text-sm font-extrabold btn-zalo flex items-center justify-center gap-2">
-            <span class="px-1.5 py-0.5 rounded bg-white text-[#0068FF] text-[10px] font-black leading-none">Zalo</span>
+          <a href="https://zalo.me/0971838858" target="_blank" rel="noopener noreferrer" class="btn btn--zalo">
+            <span class="zalo-chip">Zalo</span>
             <span>0971 838 858</span>
           </a>
         </div>
@@ -1659,16 +1578,14 @@
       activeModalProductId = productId;
       renderSpecsModalContent(productId);
       const modal = document.getElementById('specsModal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      modal.classList.add('is-open');
       document.body.style.overflow = 'hidden';
     }
 
     function closeSpecsModal() {
       activeModalProductId = null;
       const modal = document.getElementById('specsModal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
+      modal.classList.remove('is-open');
       document.body.style.overflow = '';
     }
 
@@ -1720,11 +1637,9 @@
       const btnVi = document.getElementById('langBtnVi');
       const btnEn = document.getElementById('langBtnEn');
       btnVi.classList.toggle('active', lang === 'vi');
-      btnVi.classList.toggle('text-cj-slate', lang !== 'vi');
       btnVi.setAttribute('aria-pressed', String(lang === 'vi'));
 
       btnEn.classList.toggle('active', lang === 'en');
-      btnEn.classList.toggle('text-cj-slate', lang !== 'en');
       btnEn.setAttribute('aria-pressed', String(lang === 'en'));
 
       document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -1734,55 +1649,56 @@
         }
       });
 
-      document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-        const key = el.getAttribute('data-i18n-placeholder');
-        if (dict[key] !== undefined) {
-          el.setAttribute('placeholder', dict[key]);
-        }
-      });
-
+      updateHeroStage(false);
+      renderHeroSwitcher();
       updateConfigurationPreview();
       renderProducts();
+
       if (activeModalProductId) {
         renderSpecsModalContent(activeModalProductId);
       }
     }
 
+    // Mobile Menu Controls
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const menuIconOpen = document.getElementById('menuIconOpen');
     const menuIconClose = document.getElementById('menuIconClose');
 
     function toggleMobileMenu(forceState) {
-      const isCurrentlyOpen = mobileMenu.style.display === 'block';
+      const isCurrentlyOpen = mobileMenu.classList.contains('is-open');
       const shouldOpen = typeof forceState === 'boolean' ? forceState : !isCurrentlyOpen;
 
-      mobileMenu.style.display = shouldOpen ? 'block' : 'none';
-      menuIconOpen.classList.toggle('hidden', shouldOpen);
-      menuIconClose.classList.toggle('hidden', !shouldOpen);
+      mobileMenu.classList.toggle('is-open', shouldOpen);
+      menuIconOpen.classList.toggle('is-hidden', shouldOpen);
+      menuIconClose.classList.toggle('is-hidden', !shouldOpen);
       mobileMenuBtn.setAttribute('aria-expanded', String(shouldOpen));
     }
 
     mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
-
     document.querySelectorAll('.mobile-nav-link').forEach((link) => {
       link.addEventListener('click', () => toggleMobileMenu(false));
     });
 
     window.addEventListener('resize', () => {
-      if (window.innerWidth >= 1024 && mobileMenu.style.display === 'block') {
+      if (window.innerWidth >= 1024 && mobileMenu.classList.contains('is-open')) {
         toggleMobileMenu(false);
       }
     });
 
-    // -----------------------------------------------------------------------
-    // DIRECT CONSULTATION CONFIGURATION PREVIEW & CLIPBOARD COPY HELPER
-    // -----------------------------------------------------------------------
+    // Header scroll shadow
+    const siteHeader = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => {
+      siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+    }, { passive: true });
+
+    // Configuration Preview + Live Real Product Cutout Thumbnail
     function updateConfigurationPreview() {
       const locationSelect = document.getElementById('officeLocation');
       const planSelect = document.getElementById('rentalPlan');
       const modelSelect = document.getElementById('preferredModel');
       const previewEl = document.getElementById('configPreviewText');
+      const thumbEl = document.getElementById('configPreviewImg');
       if (!locationSelect || !planSelect || !modelSelect || !previewEl) return;
 
       const locationText = locationSelect.options[locationSelect.selectedIndex].text;
@@ -1790,9 +1706,23 @@
       const modelText = modelSelect.options[modelSelect.selectedIndex].text;
 
       previewEl.textContent = `${locationText} • ${planText} • ${modelText}`;
+
+      if (thumbEl) {
+        const matched = productsData.find((p) => p.selectValue === modelSelect.value);
+        if (matched) {
+          thumbEl.src = matched.image;
+          thumbEl.alt = matched.model;
+        } else if (planSelect.value === 'plan-a4') {
+          thumbEl.src = 'assets/products/hp-9010.png';
+          thumbEl.alt = 'HP OfficeJet Pro 9010';
+        } else {
+          thumbEl.src = 'assets/products/sindoh-d422.png';
+          thumbEl.alt = 'Sindoh D422';
+        }
+      }
     }
 
-    function copySelectedConfig() {
+    async function copySelectedConfig() {
       const t = translations[currentLang];
       const locationSelect = document.getElementById('officeLocation');
       const planSelect = document.getElementById('rentalPlan');
@@ -1809,24 +1739,54 @@
         .replace('{plan}', planText)
         .replace('{model}', modelText);
 
-      const tempTextarea = document.createElement('textarea');
-      tempTextarea.value = formattedText;
-      tempTextarea.style.position = 'fixed';
-      tempTextarea.style.opacity = '0';
-      document.body.appendChild(tempTextarea);
-      tempTextarea.select();
-      try {
-        document.execCommand('copy');
-      } catch (err) {}
-      document.body.removeChild(tempTextarea);
+      let copied = false;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(formattedText);
+          copied = true;
+        } catch (err) {}
+      }
+
+      if (!copied) {
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = formattedText;
+        tempTextarea.style.position = 'fixed';
+        tempTextarea.style.opacity = '0';
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+        try {
+          document.execCommand('copy');
+        } catch (err) {}
+        document.body.removeChild(tempTextarea);
+      }
 
       if (toastEl) {
         toastEl.textContent = t.copySuccessMsg;
-        toastEl.classList.remove('hidden');
+        toastEl.classList.add('is-visible');
         setTimeout(() => {
-          toastEl.classList.add('hidden');
+          toastEl.classList.remove('is-visible');
         }, 4500);
       }
+    }
+
+    // Subtle Scroll Reveal
+    function initScrollReveal() {
+      const revealEls = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
+
+      revealEls.forEach((el) => observer.observe(el));
     }
 
     (function init() {
@@ -1836,18 +1796,20 @@
         if (saved === 'vi' || saved === 'en') initialLang = saved;
       } catch (err) {}
       setLanguage(initialLang);
+      initScrollReveal();
     })();
 
-    // Expose all interactive handlers cleanly on window
+    // Expose interactive handlers on window
     window.setLanguage = setLanguage;
     window.filterProducts = filterProducts;
+    window.selectHeroProduct = selectHeroProduct;
+    window.openHeroActiveSpecs = openHeroActiveSpecs;
     window.openSpecsModal = openSpecsModal;
     window.closeSpecsModal = closeSpecsModal;
     window.selectModelForQuote = selectModelForQuote;
     window.selectPlanForQuote = selectPlanForQuote;
     window.updateConfigurationPreview = updateConfigurationPreview;
     window.copySelectedConfig = copySelectedConfig;
-    window.handleDriveImageError = handleDriveImageError;
   </script>
 </body>
 </html>
